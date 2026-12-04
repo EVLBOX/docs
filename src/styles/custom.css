@@ -425,3 +425,27 @@ starlight-toc a[aria-current='true'] {
   background-color: rgba(0, 212, 255, 0.1);
   color: var(--sl-color-accent);
 }
+
+/* ===== SETTINGS REFERENCE TABLES =====
+   Used by pages that wrap their tables in <div class="settings-ref">:
+   a fixed Setting / Default / What it does layout instead of columns sized
+   by their content, so every table on the page lines up. */
+.settings-ref table {
+  display: table;
+  width: 100%;
+  table-layout: fixed;
+}
+.settings-ref :is(th, td):nth-child(1) { width: 30%; }
+.settings-ref :is(th, td):nth-child(2) { width: 18%; }
+.settings-ref td:nth-child(1) { font-weight: 600; color: var(--sl-color-white); }
+.settings-ref td:nth-child(2) { color: var(--sl-color-gray-3); }
+@media (max-width: 40rem) {
+  /* Phones: stack each row so nothing is squeezed into a 90px column. */
+  .settings-ref :is(thead) { display: none; }
+  .settings-ref :is(table, tbody, tr, td) { display: block; width: auto !important; }
+  .settings-ref tr { margin: 0 !important; padding: 0.75rem 0; border-bottom: 1px solid var(--sl-color-hairline); }
+  .settings-ref td { border: 0; padding: 0; margin: 0 !important; }
+  .settings-ref td:nth-child(2) { font-size: var(--sl-text-sm); }
+  .settings-ref td:nth-child(3) { margin-top: 0.25rem !important; }
+  .settings-ref td:nth-child(2)::before { content: "Default: "; }
+}
