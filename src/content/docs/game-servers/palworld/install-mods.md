@@ -14,21 +14,21 @@ To run mods, switch your server to the **Palworld Proton** egg. That runs the Wi
 
 ## 1. Change the egg
 
-1. Log in to the [Nitro Panel](https://nitro.evlbox.com) and stop your server.
-2. Open **Settings** in the sidebar.
-3. Under **Change Egg**, pick **Palworld Proton** from the dropdown.
-4. Click **Apply**.
+1. Log in to the [Nitro Panel](https://nitro.evlbox.com) and open **Settings** in the sidebar.
+2. Under **Change Egg**, pick **Palworld Proton** from the dropdown.
+3. Leave the option to delete files **off**, then confirm. If the server is running, the panel stops it first.
+
 
 ![Change Egg dialog in the Nitro Panel with Palworld Proton selected](/docs/palworld/change_egg.png)
 
-Swapping back is the same process — choose **Palworld Linux** and apply.
+Swapping back is the same process: choose **Palworld Linux**.
 
 :::caution
-Applying a new egg reinstalls the server files. Your world saves in `Pal/Saved/SaveGames/` are kept, but `PalWorldSettings.ini` is restored from defaults and the UE4SS mod list is reset. Your Startup tab settings are re-applied on the next start, so nothing there is really lost.
+Changing the egg reinstalls the server files. Your world in `Pal/Saved/SaveGames/` is kept, and so are your [Game Config](/docs/game-servers/palworld/server-settings/) settings. If you tick the option to delete files, your world is deleted too, so take a [backup](/docs/getting-started/nitro-panel/creating-backups/) first if you're unsure.
 :::
 
-5. Check the **Startup** tab. **Mod Loader (UE4SS)** is on by default — that's what installs the mod framework for you.
-6. Start the server.
+4. Open **Game Config**, go to the **Updates & saves** tab, and check that **Mod Loader (UE4SS)** is on. It's on by default, and it installs the mod framework for you.
+5. Start the server.
 
 ## 2. Upload your mods
 
@@ -36,13 +36,19 @@ Stop the server, open the **Files** tab, and put the mod in the folder that matc
 
 | Mod type | Where it goes |
 |---|---|
-| Lua mods | `Pal/Binaries/Win64/Mods/` |
+| Lua mods | `Pal/Binaries/Win64/ue4ss/Mods/` |
 | Blueprint / `.pak` mods | `Pal/Content/Paks/LogicMods/` |
 
 Restart the server after adding a mod.
 
+Many mods come with both a `Mods` folder and a `LogicMods` folder. Put the contents of each in the matching folder above.
+
 :::note
-The folders already sitting in `Pal/Binaries/Win64/Mods/` dated **2024-02-14** are UE4SS's own bundled examples, not something we installed for you. Leave them alone — especially `BPModLoaderMod`, which is what loads `.pak` mods.
+The folders already in `Pal/Binaries/Win64/ue4ss/Mods/` are UE4SS's own mods, not something you need to remove. Leave them alone, especially `BPModLoaderMod`, which is what loads `.pak` mods. The file `mods.txt` in that folder lists which mods are switched on.
+:::
+
+:::caution[Had mods before December 2026?]
+The mod loader was updated and its mod folder moved. If your Lua mods are in the old `Pal/Binaries/Win64/Mods/` folder, reinstall the server from **Settings** (your world is kept), then move them into `Pal/Binaries/Win64/ue4ss/Mods/`.
 :::
 
 ## 3. Confirm the mod loaded
@@ -53,7 +59,6 @@ Palworld's dedicated server is unusually quiet on its own, so we add our own sta
 
 ```
 [EVLBOX] Server is up and accepting connections.
-[EVLBOX] Watching for player joins and leaves. No players online.
 ```
 
 ## Snapshotting your server with GameSwap
@@ -73,11 +78,11 @@ Name your freeze something like `palworld-vanilla-july2026` so it's easy to pick
 - **Mods are third-party software and aren't covered by support.** If a mod breaks your server, the fix is to remove it.
 - **Back up your save first.**
 - **Check the mod is still maintained.** Palworld updates regularly break mods that hook into the game. A mod that hasn't been updated in a year will usually load, print a cheerful startup message, and then quietly do nothing.
-- To rule a mod out as the cause of a problem, set **Mod Loader (UE4SS)** to `0` on the Startup tab and reinstall. That gives you a clean, unmodded server.
+- To rule a mod out as the cause of a problem, turn **Mod Loader (UE4SS)** off in Game Config and reinstall the server. That gives you a clean, unmodded server, and your mods stay on disk for later.
 
-## Startup settings on the Proton egg
+## Proton-only settings
 
-These three settings only exist on the Proton egg.
+These three settings are on the **Updates & saves** tab of Game Config, and only exist on the Proton egg.
 
 | Setting | Default | What it does |
 |---|---|---|
@@ -85,7 +90,7 @@ These three settings only exist on the Proton egg.
 | **Console Log Output** | On | Runs the game's console build so its log reaches your panel console. Leave on unless the server misbehaves |
 | **Show Player Joins/Leaves** | On | Reports joins and leaves in the console every 30 seconds |
 
-Everything else is configured the same way as on the Linux egg — see [Change your Server Settings](/docs/game-servers/palworld/server-settings). Don't edit `Pal/Saved/Config/WindowsServer/PalWorldSettings.ini` by hand; it's rewritten from your Startup tab settings on every start.
+Everything else is configured the same way as on the Linux egg. See [How to Change Server Settings](/docs/game-servers/palworld/server-settings/). Game Config rebuilds `Pal/Saved/Config/WindowsServer/PalWorldSettings.ini` on every start, so hand edits are replaced unless you switch to [manual mode](/docs/game-servers/palworld/server-settings/#editing-palworldsettingsini-by-hand).
 
 ## Chat logging
 
@@ -96,7 +101,7 @@ The only way to capture chat is a mod that reads it from inside the game, which 
 ## Removing a mod
 
 1. Stop the server.
-2. Delete the mod's files from `Pal/Binaries/Win64/Mods/` or `Pal/Content/Paks/LogicMods/`.
+2. Delete the mod's files from `Pal/Binaries/Win64/ue4ss/Mods/` or `Pal/Content/Paks/LogicMods/`.
 3. Start the server and watch the console.
 
 ## Troubleshooting
@@ -104,11 +109,12 @@ The only way to capture chat is a mod that reads it from inside the game, which 
 | Issue | Cause and fix |
 |---|---|
 | Mod loads but does nothing | Almost always an outdated mod. Check the console for `[Lua]` errors after startup |
-| Server won't start after adding a mod | Remove the mod's files and restart. If you're not sure which mod, set **Mod Loader (UE4SS)** to `0` and reinstall |
-| Server won't start after a game update | Set **Console Log Output** to `0` and restart |
-| `.pak` mod never loads | `BPModLoaderMod` is missing from `Pal/Binaries/Win64/Mods/`. Reinstall with **Mod Loader (UE4SS)** on |
-| Console looks empty | Normal for Palworld. As long as you see `[EVLBOX] Server is up`, the server is running. Try `ShowPlayers` |
-| Settings not applying | Change them on the **Startup** tab, not in the `.ini` file, then restart |
+| Server won't start after adding a mod | Remove the mod's files and restart. If you're not sure which mod, turn **Mod Loader (UE4SS)** off and reinstall |
+| Server won't start after a game update | Turn **Console Log Output** off and restart. Mods often need an update from their authors after a game update, too |
+| `.pak` mod never loads | `BPModLoaderMod` is missing from `Pal/Binaries/Win64/ue4ss/Mods/`. Reinstall with **Mod Loader (UE4SS)** on |
+| Lua mods stopped loading after a reinstall | They're in the old `Pal/Binaries/Win64/Mods/` folder. Move them to `Pal/Binaries/Win64/ue4ss/Mods/` |
+| Console looks empty | Normal for Palworld. As long as you see `[EVLBOX] Server is up`, the server is running. Type `players` to check who is online |
+| Settings not applying | Change them in **Game Config**, not in the `.ini` file, then restart |
 | Lost world after switching eggs | Restore a backup from `Pal/Saved/SaveGames/`, or a GameSwap freeze if you took one |
 
 ---

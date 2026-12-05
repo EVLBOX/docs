@@ -1,164 +1,98 @@
 ---
 title: "How to Change Server Settings"
-description: "How to configure your Palworld server settings from the Nitro Panel"
+description: "Change your Palworld server's settings with Game Config in the Nitro Panel: categories, search, presets, saving and moving settings between servers."
 ---
 
-Palworld allows players to adjust several World Settings. This can be done in game for a single player game, but for your dedicated server these are all managed from the **Startup** tab in the Nitro control panel.
+Everything in your server's `PalWorldSettings.ini` (rates, death penalty, PvP, base limits, passwords and more) is changed from the **Game Config** page in the Nitro Panel. You don't need to edit the file yourself.
 
-[How to Use the Configuration Builder](#how-to-use-the-configuration-builder)
+For what each setting does and its default, see the [Palworld Server Settings Reference](/docs/game-servers/palworld/settings-reference/).
 
-[Available Settings](#available-settings)
+## Change a setting
 
-[Memory Leak Issues and Server Settings](#memory-leak-issues-and-server-settings)
+1. Log in to the [Nitro Panel](https://nitro.evlbox.com) and open your Palworld server.
+2. Click **Game Config** in the server menu.
 
+   <img src="/docs/palworld/panel/gameconfig-overview.png" alt="The Game Config page for a Palworld server" width="1440" height="900" loading="lazy" />
 
-## How to Use the Configuration Builder
-Every setting from the PalWorldSettings.ini file is available in the "Startup" section of the Nitro control panel - there is no need to edit the file directly. Settings with a fixed set of choices show as dropdowns, and the rest are text fields.
+3. Pick a category from the tabs across the top, such as **World** or **Pals**, or type in the search box to find a setting by name. **Only what I changed** shows just the settings you've moved away from the defaults.
+
+   Each category has a **What do these settings do?** link to the [settings reference](/docs/game-servers/palworld/settings-reference/).
+4. Change the value. Rates use a slider, on/off settings use a switch, and settings with a fixed list of choices use a dropdown. A changed setting is marked **Unsaved** and shows its default underneath. Click **Reset** to put it back to the default.
+5. A bar appears at the bottom of the page listing your unsaved changes. Click **Review changes** to check them, or **Discard** to throw them away.
+
+   <img src="/docs/palworld/panel/gameconfig-save.png" alt="The save bar at the bottom of Game Config" width="1186" height="327" loading="lazy" />
+
+6. If the server is stopped, click **Save changes**. They apply when you next start it.
+
+   If the server is running, click **Save and restart** to apply them now, or **Save** to apply them at the next restart. After **Save**, a **Restart needed to apply saved settings** reminder stays on the page until you restart.
+
+:::note
+Palworld only reads its settings when it starts, so a saved change does nothing until the server restarts.
+:::
+
+## Start from a preset
+
+Click **Presets** at the top of the page to load a set of settings in one click:
+
+| Preset | What it changes |
+|---|---|
+| **Game defaults** | Puts every gameplay setting back to Palworld's defaults. |
+| **Relaxed co-op** | Double EXP and gathering, easier catching, slower hunger, and nothing dropped on death. |
+| **Hard** | Half EXP, harder catching, less from gathering, everything dropped on death, and players take more damage. |
+| **Hardcore** | Everything dropped on death, no respawning, and Pals that die are lost. |
+
+A preset only touches gameplay settings. Your server name, passwords and update options stay as they are. A preset shows up as unsaved changes, so you can adjust it before saving.
+
+To keep your own setup as a preset, click **Save mine**. Your own presets are kept in this browser only, so use **Export** (below) to keep a copy for good.
+
+## Move settings between servers
+
+<img src="/docs/palworld/panel/gameconfig-import-export.png" alt="Import and Export, with the Export panel open" width="1170" height="436" loading="lazy" />
+
+To copy your settings to another server, or keep a copy for later:
+
+- **Export** gives you your settings as a `PalWorldSettings.ini`. Click **Download file**, or **Copy to clipboard**.
+- **Import** takes the contents of a `PalWorldSettings.ini` from another server. Paste the file's text into the box and click **Stage these settings**. Every setting Game Config recognises shows up as an unsaved change, so you can check it with **Review changes** before you save.
+
+Passwords are never included in an exported file, and any passwords in an imported file are ignored.
+
+## Editing PalWorldSettings.ini by hand
+
+By default, Game Config rebuilds `PalWorldSettings.ini` every time the server starts, so anything you change in the file by hand is replaced. If you'd rather edit the file yourself, switch Game Config to manual mode.
+
+### Switch to manual mode
+
+1. In Game Config, open the **Advanced** category and scroll to the **Settings file** card at the end.
+2. Click **Edit the file myself**, then **Yes, I will edit the file**. Any unsaved changes on the page are discarded.
+3. Stop the server, open **Files** and edit `Pal/Saved/Config/LinuxServer/PalWorldSettings.ini` (`Pal/Saved/Config/WindowsServer/PalWorldSettings.ini` on a [Proton server](/docs/game-servers/palworld/install-mods/)). Save it, then start the server.
 
 :::caution
-The settings in the Startup tab are re-applied to the PalWorldSettings.ini file every time the server starts. Any manual edits to the ini file will be overwritten, so always use the Startup tab.
+Only edit the file while the server is stopped. The game writes the file when it shuts down, so changes made while it's running can be lost.
 :::
-1. Login to the Nitro Panel, go to the console and stop your server.
 
-2. Click on the startup tab. You can now edit any settings you like, and on server start, they will be added to your PalWorldSettings.ini file for you automatically.
+In manual mode, gameplay settings come from the file. The panel still sets these on every start, and they are the only settings left on the Game Config page:
 
-![palworldsettings.png](/docs/palworld/palworldsettings.png)
+- Server Name, Max Players, Server Password and Admin Password
+- Community Server (Public Lobby), Crossplay Platforms and Public IP
+- Auto Update and Multithreading Launch Options
+- Your server's ports
 
-3. To apply the changes, go to the console tab and Start your server.
+Edits to those in the file are replaced, so change them on the Game Config page. When the server starts, the console confirms with `[EVLBOX] Settings mode is manual`.
+
+### Switch back
+
+Click **Let Game Config manage it** on the **Settings file** card, then **Yes, manage it for me**. At the next start the file is rebuilt from the Game Config page, and your hand edits are replaced.
 
 :::tip
-If you have any questions, don't hesitate to reach out to our support team!
+To keep your hand edits, switch back first, then use **Import** to paste in your file's text and save before you restart. See [Move settings between servers](#move-settings-between-servers).
 :::
 
-## Available Settings
+## If a setting doesn't take effect
 
-To see full details on what each setting does, please see the [official guide](https://docs.palworldgame.com/settings-and-operation/configuration).
-
-### Server
-
-| Setting | Default | Description |
-|---------|---------|-------------|
-| Auto Update | `1` | Auto update the server on start. |
-| Server Name | `EVLBOX Palworld Server` | The name of the server as shown in the server browser. |
-| Server Description | `Hosted by EVLBOX` | The description of the server. |
-| Max Players | `32` | Maximum number of players that can join the server. |
-| Server Password | `*(empty)*` | If specified, players must provide this password to join the server. Leave empty for no password. |
-| Admin Password | `Changeme` | Password to gain access to administrator commands on the server. CHANGE THIS before inviting players - anyone who knows it can run admin commands in-game. |
-| Community Server (Public Lobby) | `0` | Registers the server on the in-game community server list. REQUIRED for PS5 and Xbox players to join - consoles cannot connect by IP address. Off by default so new servers start unlisted; turn on for console crossplay or a public listing. |
-| Crossplay Platforms | `Steam+Xbox+PS5+Mac` | Which platforms can join the server. Steam+Xbox+PS5+Mac allows everyone (recommended). Steam+Mac is PC-only crossplay, Xbox+PS5 is console-only. Console players also require the Community Server setting to be On. |
-| Server Region | `NA` | Region label for the server. |
-| Use Authentication | `True` | Enables or disables server authentication. |
-| Ban List URL | `https://api.palworldgame.com/api/banlist.txt` | Sets the URL for the server's ban list. |
-| Use Backup Save Data | `True` | Enables or disables the server's built-in automatic save backups. |
-| Auto Save Interval | `30.000000` | Time between world auto-saves, in seconds. |
-| Show Player List | `False` | Enables or disables showing the player list in the server browser. |
-| Chat Messages Per Minute | `10` | Maximum number of chat messages a player can send per minute. |
-
-### Game Rules
-
-| Setting | Default | Description |
-|---------|---------|-------------|
-| Difficulty | `None` | Adjusts the overall difficulty of the game. |
-| Death Penalty | `All` | Defines the penalty upon player death. Valid values: None, Item, ItemAndEquipment, All. |
-| Hardcore Mode | `False` | Enables or disables hardcore mode (permanent player death). |
-| Character Recreate In Hardcore | `False` | Allows players to recreate their character after dying in hardcore mode. |
-| Pal Loss On Death | `False` | Enables or disables permanently losing Pals when they die. |
-| Enable PvP | `False` | Enables or disables player versus player (PvP) mode. |
-| Enable Player-to-Player Damage | `False` | Enables or disables player-to-player damage. |
-| Enable Friendly Fire | `False` | Enables or disables friendly fire. |
-| Is Multiplay | `False` | Enables or disables multiplayer mode. |
-| Max Co-op Players | `4` | Sets the maximum number of cooperative players in a session. |
-
-### Rates
-
-| Setting | Default | Description |
-|---------|---------|-------------|
-| EXP Rate | `1.000000` | Changes the experience gain rate for both players and creatures. |
-| Work Speed Rate | `1.000000` | Adjusts the overall work speed in the game. |
-| Day Time Speed Rate | `1.000000` | Modifies the speed of in-game time during the day. |
-| Night Time Speed Rate | `1.000000` | Modifies the speed of in-game time during the night. |
-| Pal Capture Rate | `1.000000` | Adjusts the rate at which Pal creatures can be captured. |
-| Pal Spawn Rate | `1.000000` | Adjusts the rate at which Pal creatures spawn. |
-| Pal Egg Hatching Time | `72.000000` | Sets the default hatching time (hours) for the largest Pal eggs. |
-| Pal Damage Rate (Attack) | `1.000000` | Fine-tunes Pal creature damage dealt. |
-| Pal Damage Rate (Defense) | `1.000000` | Fine-tunes Pal creature damage received. |
-| Pal Stomach Decrease Rate | `1.000000` | Adjusts the rate at which Pal creature stomach decreases. |
-| Pal Stamina Decrease Rate | `1.000000` | Adjusts the rate at which Pal creature stamina decreases. |
-| Pal HP Regen Rate | `1.000000` | Adjusts the rate of automatic Pal creature health regeneration. |
-| Pal HP Regen Rate (Sleeping) | `1.000000` | Adjusts the rate of automatic Pal creature health regeneration during sleep. |
-| Player Damage Rate (Attack) | `1.000000` | Fine-tunes player damage dealt. |
-| Player Damage Rate (Defense) | `1.000000` | Fine-tunes player damage received. |
-| Player Stomach Decrease Rate | `1.000000` | Adjusts the rate at which the player's stomach decreases. |
-| Player Stamina Decrease Rate | `1.000000` | Adjusts the rate at which the player's stamina decreases. |
-| Player HP Regen Rate | `1.000000` | Adjusts the rate of automatic player health regeneration. |
-| Player HP Regen Rate (Sleeping) | `1.000000` | Adjusts the rate of automatic player health regeneration during sleep. |
-
-### World and Items
-
-| Setting | Default | Description |
-|---------|---------|-------------|
-| Enable Invader Enemies | `True` | Turns raids on your base by invader enemies on or off. |
-| Enable Predator Boss Pals | `True` | Enables or disables predator boss Pals appearing in the wild. |
-| Aim Assist (Controller) | `True` | Enables or disables aim assist for controllers. |
-| Aim Assist (Keyboard) | `False` | Enables or disables aim assist for keyboard and mouse. |
-| Enable Non-Login Penalty | `True` | Enables or disables penalties for players who have not logged in. |
-| Enable Fast Travel | `True` | Enables or disables fast travel. |
-| Select Start Location By Map | `True` | Enables or disables the selection of starting locations on the map. |
-| Player Persists After Logout | `False` | Enables or disables players remaining in the world after logout. |
-| Item Weight Rate | `1.000000` | Adjusts the weight of items. |
-| Item Corruption Multiplier | `1.000000` | Adjusts how quickly food spoils. |
-| Equipment Durability Damage Rate | `1.000000` | Adjusts how quickly equipment loses durability. |
-| Collection Drop Rate | `1.000000` | Adjusts the drop rate of collected items. |
-| Collection Object HP Rate | `1.000000` | Adjusts the health of collectible objects. |
-| Collection Object Respawn Rate | `1.000000` | Adjusts the respawn speed of collectible objects. |
-| Enemy Drop Item Rate | `1.000000` | Adjusts the drop rate of items from defeated enemies. |
-| Max Dropped Items | `3000` | Sets the maximum number of dropped items in the world. |
-| Max Dropped UNKO Items | `100` | Sets the maximum number of dropped UNKO items in the world. |
-| Dropped Item Despawn Hours | `1.000000` | Sets the maximum time items remain in the world after being dropped. |
-| Active UNKO | `False` | Activates or deactivates UNKO. |
-| Supply Drop Interval | `180` | Interval between supply drops, in minutes. |
-
-### Building, Bases and Guilds
-
-| Setting | Default | Description |
-|---------|---------|-------------|
-| Build Object Damage Rate | `1.000000` | Adjusts the rate at which built objects take damage. |
-| Build Object Deterioration Rate | `1.000000` | Adjusts the rate at which built objects deteriorate. Set to 0 to disable structure decay. |
-| Build Object HP Rate | `1.000000` | Adjusts the health of built structures. |
-| Build Area Limit | `False` | Enables or disables the restriction on building in overlapping base areas. |
-| Max Buildings Per Base | `0` | Maximum number of buildings per base. 0 means unlimited. |
-| Max Base Camps | `128` | Sets the maximum number of base camps that can be built. |
-| Max Bases Per Guild | `4` | Sets the maximum number of base camps per guild. |
-| Max Base Camp Workers | `15` | Sets the maximum number of worker Pals in a base camp. |
-| Max Guild Players | `20` | Sets the maximum number of players in a guild. |
-| Auto Reset Inactive Guilds | `False` | Automatically resets guilds with no online players. |
-| Inactive Guild Reset Hours | `72.000000` | Sets the time after which guilds with no online players are automatically reset. |
-| Defend Other Guild Players | `False` | Enables or disables the defense of other guild players. |
-| Pickup Other Guild Death Drops | `False` | Enables or disables the pickup of death penalty drops from other guilds. |
-| Hide Other Guild Base Area FX | `False` | Hides the base camp area effect of other guilds. |
-
-### Advanced
-
-| Setting | Default | Description |
-|---------|---------|-------------|
-| Randomizer Type | `None` | Pal randomizer mode. None = no randomization, Region = randomize by region, All = completely random. |
-| Randomizer Seed | `*(empty)*` | Seed used by the Pal randomizer. Leave empty for a random seed. |
-| Randomize Wild Pal Levels | `False` | If True, wild Pal levels are fully randomized. If False, randomized levels stay tuned to the area. |
-| Allow Global Palbox Export | `True` | Allows saving Pals to the global palbox. |
-| Allow Global Palbox Import | `False` | Allows importing Pals from the global palbox. |
-
-## Memory Leak Issues and Server Settings
-
----
-
-One thing that seems to be having a postive effect on the memory leak issues is disabling the enemy invading option. This will turn off enemy raids on your base in game.
-- To turn raids off, set "Enable Invader Enemies" in the Startup tab to False.
-
-## Existing Game Data and Settings Changes
+- **Restart the server.** Saved settings only apply when the server starts.
+- **Check the console** while the server starts. If a value can't be used, the console says which setting and why.
+- **Worlds moved from single-player or co-op** may have a `WorldOption.sav` file in the save folder. While it exists, Palworld ignores most gameplay settings and the console warns you about it. Delete or rename that file in **Files**, then restart.
 
 :::caution
-When you change these settings, they will apply to your existing save.
+Settings apply to your existing world. To start a fresh world with your new settings, see [How to Delete and Archive Save Data](/docs/game-servers/palworld/delete-and-archive-saves/).
 :::
-If you would like to start a new game on your server after you have applied the settings, you will need to delete the save game data.
-
-See [Article - How to Delete and Archive Save Data](/docs/game-servers/palworld/delete-and-archive-saves) for more information

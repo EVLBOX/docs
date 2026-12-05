@@ -10,18 +10,24 @@ Characters are tied to the platform account they were created on. If a player sw
 :::
 
 ## Update the Server Settings
-1. Login to your server in the EVLBOX Nitro Panel and Stop your server
-![stop_server.png](/docs/palworld/stop_server.png)
-2. Click the Startup tab under configurations and set the following:
+1. Log in to the [Nitro Panel](https://nitro.evlbox.com) and open **Game Config** for your Palworld server.
+2. On the **Server** tab, set:
 
 | Setting | Value |
 |---------|-------|
 | Community Server (Public Lobby) | On |
-| Crossplay Platforms | `Steam+Xbox+PS5+Mac` |
+| Crossplay Platforms | Everyone |
+
+<img src="/docs/palworld/panel/gameconfig-crossplay.png" alt="Community Server and Crossplay Platforms in Game Config" width="1166" height="270" loading="lazy" />
 
 :::tip
-Crossplay Platforms is set to allow all platforms by default. You can restrict it with the dropdown - for example `Xbox+PS5` for a console-only server.
+Crossplay Platforms allows everyone by default. To restrict it, pick another option, such as **Xbox and PS5** for a console-only server.
 :::
-3. Go back to the console tab and Start your server. Wait for your server to finish setting up. More information is available in the Console Tab and Logs.
-4. Console players can now find the server under **Join Multiplayer Game → Community Servers** in Palworld. Use the search box to find your server name. Setting a Server Password is recommended if you don't want strangers joining your listed server.
-5. More information on how to login from PC can be found here: [Article - How to connect to your server](/docs/game-servers/palworld/connect-to-server)
+3. Click **Save and restart** (or **Save changes** if the server is stopped, then start it). Wait for `[EVLBOX] Server is up` in the console.
+4. Console players can now find the server under **Join Multiplayer Game → Community Servers** in Palworld. Use the search box to find your server name.
+
+:::caution
+Your server is now listed publicly. Set a **Server Password** on the same tab if you don't want strangers joining.
+:::
+
+PC players can still join by address. See [How to connect to your server](/docs/game-servers/palworld/connect-to-server/).

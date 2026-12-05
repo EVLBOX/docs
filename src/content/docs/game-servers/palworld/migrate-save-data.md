@@ -1,50 +1,60 @@
 ﻿---
-title: "How to migrate save data"
-description: "Move palworld saved games from one server to another"
+title: "How to Migrate Save Data"
+description: "Move a Palworld world from another host, another EVLBOX server, or an archive onto your EVLBOX server."
 ---
 
-
-If you have a palworld game on a different host or server and you would like to migrate it to an EVL box server, follow these steps:
+This guide moves a Palworld dedicated server world onto your EVLBOX server, whether it comes from another host, another EVLBOX server, or an archive you made earlier.
 
 :::tip
-If you have any questions or would like EVLBox support to migrate your data, please contact us or create a ticket
+Rather we did it for you? [Create a ticket](https://evlbox.com/help) and our support team will move your world.
 :::
-- If you are migrating from one EVL Box Server to another, you will want to login to the nitro panel, archive the 0 folder and download the data to your local machine. More information on how to do this can be found on this page: [How to Delete and Archive Save Data](/docs/game-servers/palworld/delete-and-archive-saves) 
 
-![palworld_0_folder.png](/docs/palworld/palworld_0_folder.png)
+## 1. Get your world
 
+You need the world's `0` folder from `Pal/Saved/SaveGames`, as a `.zip` or `.tar.gz` file.
 
-## How to Upload Game Data to your Server
-1. You have your save game data in a .tar or zip file on your local machine 
+- **From another EVLBOX server:** archive and download the `0` folder. See [How to Delete and Archive Saved Game Data](/docs/game-servers/palworld/delete-and-archive-saves/#archive-and-download-your-world).
+- **From another host:** download `Pal/Saved/SaveGames/0` with their file manager or SFTP, and zip it up.
 
-![downloaded_game_file.png](/docs/palworld/downloaded_game_file.png)
+## 2. Upload it
 
-2. Login to nitro.evlbox.com and click on the console. Click Stop on your server. 
-3. Once you server is offline, navigate to the file manager and click on Pal/Saved/SaveGames
-4. You will need to delete the 0 folder.  If there is any data within that you may want to save for future use, click on the folder and archive it first, then click on the folder again and delete it. Your screen should now be empty or only contain an archived zip file. You can rename this folder to make identification easier. 
+1. Log in to the [Nitro Panel](https://nitro.evlbox.com) and stop your server.
+2. Open **Files** in the server menu and go to `Pal/Saved/SaveGames`.
+3. If there's already a `0` folder, archive it first if you want to keep it, then delete it. See [How to Delete and Archive Saved Game Data](/docs/game-servers/palworld/delete-and-archive-saves/).
+4. Click **Upload** and pick your `.zip` or `.tar.gz` file.
 
-![palworldarchived.png](/docs/palworld/palworldarchived.png)
+   <img src="/docs/palworld/panel/files-upload.png" alt="The Upload button in Files" width="1170" height="72" loading="lazy" />
 
-5. Now Select Upload and select the .tar or zip file containing the data you wish to use. If it was a previously archived file, it will appear as a new archived file. Click the three dots next to the one you want to use and select "Unarchive". You should now see both a 0 folder and the archived data. 
+5. Open the file's menu and choose **Unarchive**. You should now have a `0` folder.
 
-![unarchivesavedata.png](/docs/palworld/unarchivesavedata.png)
+   <img src="/docs/palworld/panel/files-archive-menu.png" alt="An archive's menu with Unarchive" width="1170" height="443" loading="lazy" />
 
+   :::note
+   Check that `Pal/Saved/SaveGames/0` holds a folder with a long name made of letters and numbers. If your archive unpacked as `0/0/...` or as that long-named folder on its own, move things so the long-named folder sits directly inside `0`.
+   :::
 
-6. Click on the 0 folder and click on the folder within, this screen now has the dedicated server name that you can copy in the breadcrumb. Highlight this string of characters and copy it
+## 3. Point the server at your world
 
-![server_breadcrumb.png](/docs/palworld/server_breadcrumb.png)
+Palworld picks the world by the name of that long-named folder, so the server needs to know it.
 
-7. Now click on file manager and navigate to the Pal/Saved/Config/LinuxServer folder 
+1. Open `0`, then open the long-named folder inside it. Copy its name from the path at the top of the page.
 
-![linuxfolder_navigation.png](/docs/palworld/linuxfolder_navigation.png)
+   <img src="/docs/palworld/panel/files-world-folder.png" alt="The world folder's name in the path" width="1170" height="222" loading="lazy" />
 
-8. Scroll down and fild the "GameUserSettings.ini" file and click on it. 
+2. Go to `Pal/Saved/Config/LinuxServer` and open `GameUserSettings.ini`. On a [Proton server](/docs/game-servers/palworld/install-mods/) the folder is `Pal/Saved/Config/WindowsServer` instead.
 
-![game_user_settings_file.png](/docs/palworld/game_user_settings_file.png)
+   <img src="/docs/palworld/panel/files-config-folder.png" alt="GameUserSettings.ini in the config folder" width="1170" height="987" loading="lazy" />
 
-9. On Line 7 You will see "DedicatedServerName = {old number}" Delete this string and paste the new dedicated server name here. Delete any blank lines that get added and click Save Content.
+3. Find the line that starts with `DedicatedServerName=`. Replace everything after the `=` with the name you copied, then click **Save Content**.
 
-![update_dedicated_server_name.png](/docs/palworld/update_dedicated_server_name.png)
+   <img src="/docs/palworld/panel/files-gameusersettings.png" alt="DedicatedServerName in GameUserSettings.ini" width="1170" height="710" loading="lazy" />
 
-10. Go back to the Console and Start your server. Log in to the game and you should now be able to access your saved game data. 
+4. Start your server, then join to check your world is there.
 
+## Moving a single-player or co-op world
+
+A world from single-player or co-op comes with a `WorldOption.sav` file inside the long-named folder. While it's there, Palworld ignores most of your [Game Config](/docs/game-servers/palworld/server-settings/) settings and uses the ones saved with the world. The console warns you when this happens. Delete `WorldOption.sav` if you want your Game Config settings to apply.
+
+:::caution
+In a co-op world, the host's character is stored differently from everyone else's, so the host usually can't load their character on a dedicated server. Fixing this needs a community save-editing tool, and those tools often break after a game update.
+:::

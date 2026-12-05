@@ -1,6 +1,6 @@
 ﻿---
 title: "Palworld Hosting"
-description: "Host your Palworld server with EVLBOX. Guides for connecting, server settings, admin commands, save management, RCON, and Xbox support."
+description: "Host your Palworld server with EVLBOX. Guides for connecting, server settings, admin commands, save management, console commands, and Xbox support."
 head:
   - tag: meta
     attrs:
@@ -13,7 +13,7 @@ head:
   - tag: meta
     attrs:
       property: "og:description"
-      content: "Host your Palworld server with EVLBOX. Guides for connecting, server settings, admin commands, save management, RCON, and Xbox support."
+      content: "Host your Palworld server with EVLBOX. Guides for connecting, server settings, admin commands, save management, console commands, and Xbox support."
   - tag: meta
     attrs:
       property: "og:image"
@@ -41,7 +41,7 @@ head:
   - tag: meta
     attrs:
       name: "twitter:description"
-      content: "Host your Palworld server with EVLBOX. Guides for connecting, server settings, admin commands, save management, RCON, and Xbox support."
+      content: "Host your Palworld server with EVLBOX. Guides for connecting, server settings, admin commands, save management, console commands, and Xbox support."
   - tag: meta
     attrs:
       name: "twitter:image"
@@ -54,7 +54,7 @@ head:
     attrs:
       type: "application/ld+json"
     content: |
-      {"@context":"http://schema.org","@type":"Article","headline":"Palworld Server Hosting | Catch & Battle with EVLBOX","description":"Host your Palworld server with EVLBOX. Guides for connecting, server settings, admin commands, save management, RCON, and Xbox support.","url":"https://evlbox.com/docs/game-servers/palworld/","image":"https://evlbox.com/docs/palworld/palworld_header.jpg","imageAlt":"Palworld Game Header","author":{"@type":"Organization","name":"EVLBOX","url":"https://evlbox.com"},"publisher":{"@type":"Organization","name":"EVLBOX","logo":{"@type":"ImageObject","url":"https://evlbox.com/docs/favicon.png"}}}
+      {"@context":"http://schema.org","@type":"Article","headline":"Palworld Server Hosting | Catch & Battle with EVLBOX","description":"Host your Palworld server with EVLBOX. Guides for connecting, server settings, admin commands, save management, console commands, and Xbox support.","url":"https://evlbox.com/docs/game-servers/palworld/","image":"https://evlbox.com/docs/palworld/palworld_header.jpg","imageAlt":"Palworld Game Header","author":{"@type":"Organization","name":"EVLBOX","url":"https://evlbox.com"},"publisher":{"@type":"Organization","name":"EVLBOX","logo":{"@type":"ImageObject","url":"https://evlbox.com/docs/favicon.png"}}}
 ---
 
 
@@ -67,20 +67,32 @@ head:
 - [Connect to your Server](/docs/game-servers/palworld/connect-to-server/)
 - [Change your Server Name and Password](/docs/game-servers/palworld/server-name-and-password/)
 - [Change your Server Settings](/docs/game-servers/palworld/server-settings/)
+- [Server Settings Reference](/docs/game-servers/palworld/settings-reference/)
+- [Manage Players](/docs/game-servers/palworld/manage-players/)
 - [Admin Commands](/docs/game-servers/palworld/admin-commands/)
 - [Install Mods](/docs/game-servers/palworld/install-mods/)
 - [Delete and Archive Save Data](/docs/game-servers/palworld/delete-and-archive-saves/)
 - [Change your Server RAM and CPU](/docs/game-servers/palworld/change-server-specs/)
 - [Migrate Save Data](/docs/game-servers/palworld/migrate-save-data/)
 - [Restore Saves from Backup Data](/docs/game-servers/palworld/restore-saves/)
-- [Enable Automatic Updates](/docs/game-servers/palworld/update-server/)
-- [Schedule Automatic Server Starts](/docs/game-servers/palworld/scheduled-start/)
-- [Setup RCON Commands](/docs/game-servers/palworld/rcon-commands/)
+- [Update your Server](/docs/game-servers/palworld/update-server/)
+- [Schedule Server Restarts](/docs/game-servers/palworld/scheduled-start/)
+- [Console Commands](/docs/game-servers/palworld/rcon-commands/)
 - [Console Crossplay: Xbox and PS5](/docs/game-servers/palworld/xbox-server/)
 
 ## Updates
 
 ---
+**12/4/26**
+Your Palworld server got a big upgrade, with two new pages in the Nitro Panel:
+
+- **Players & Map** shows who is online, their guilds and bases, and where everyone is on a live map. Kick, ban and message players without joining the game. See [Manage Players](/docs/game-servers/palworld/manage-players/).
+- **Game Config** puts every server setting in one place, with search, presets and import/export. See [Change your Server Settings](/docs/game-servers/palworld/server-settings/) and the [Settings Reference](/docs/game-servers/palworld/settings-reference/).
+
+<img src="/docs/palworld/panel/players-map-zoomed.png" alt="The Players & Map page showing a player and their guild's base" width="585" height="332" loading="lazy" />
+
+The server itself has new tricks too: it saves a copy of your world before every game update, has new [console commands](/docs/game-servers/palworld/rcon-commands/), and can run as a modded Windows (Proton) server through Egg Changer. See [Install Mods](/docs/game-servers/palworld/install-mods/).
+
 **7/8/26**
 Console crossplay is here! Your server can now be joined from Xbox, PS5, and Mac in addition to Steam. Turn on the new "Community Server (Public Lobby)" setting in the Startup tab so console players can find your server in the in-game Community Servers browser. See the updated [Console Crossplay guide](/docs/game-servers/palworld/xbox-server/) for full steps. Every server setting from PalWorldSettings.ini is now also editable from the Startup tab - see [Change your Server Settings](/docs/game-servers/palworld/server-settings/).
 
