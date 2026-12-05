@@ -3,7 +3,7 @@ title: "Admin Commands"
 description: "How to become an admin on your Palworld server and the in-game admin commands you can use."
 ---
 
-Admin commands let you kick and ban players, teleport, broadcast messages and shut the server down from inside the game. You can also run most of them from the panel console without joining the game. See [Console Commands](/docs/game-servers/palworld/rcon-commands/).
+Admin commands let you kick and ban players, teleport, broadcast messages and shut the server down from inside the game. You can also run most of them from the panel console without joining the game. See [Console Commands](/docs/game-servers/palworld/rcon-commands/), or use the [Players & Map page](/docs/game-servers/palworld/manage-players/) to kick, ban and message players with a click.
 
 ## Find or set your admin password
 
@@ -48,5 +48,5 @@ Type these in the in-game chat after you've become an admin.
 | `/ToggleSpectate` | Switches you in and out of spectator mode. |
 
 :::tip
-To find a player's ID, type `players` in the panel console. It lists everyone online with their user ID. For Steam players, the number after `steam_` is their Steam ID.
+To find a player's ID, open the [Players & Map page](/docs/game-servers/palworld/manage-players/) or type `players` in the panel console. Both list everyone online with their user ID. For Steam players, the number after `steam_` is their Steam ID.
 :::

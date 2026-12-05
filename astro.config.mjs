@@ -220,6 +220,7 @@ export default defineConfig({
 								{ label: 'Server Name & Password', slug: 'game-servers/palworld/server-name-and-password' },
 								{ label: 'Server Settings', slug: 'game-servers/palworld/server-settings' },
 								{ label: 'Settings Reference', slug: 'game-servers/palworld/settings-reference' },
+								{ label: 'Manage Players', slug: 'game-servers/palworld/manage-players' },
 								{ label: 'Admin Commands', slug: 'game-servers/palworld/admin-commands' },
 								{ label: 'Install Mods', slug: 'game-servers/palworld/install-mods' },
 								{ label: 'Delete & Archive Saves', slug: 'game-servers/palworld/delete-and-archive-saves' },

@@ -11,7 +11,7 @@ This page explains each setting on the **Game Config** page in the Nitro Panel. 
 ## Before you change anything
 
 - **Changes apply when the server restarts.** Save on the Game Config page, then restart from the console.
-- **The panel rebuilds `PalWorldSettings.ini` every time the server starts.** Any setting the panel manages is written from the panel, so hand edits to that setting in the file are replaced. Change it on the Game Config page instead.
+- **The panel rebuilds `PalWorldSettings.ini` every time the server starts**, so hand edits to the file are replaced. Change settings on the Game Config page instead, or switch to [manual mode](/docs/game-servers/palworld/server-settings/#editing-palworldsettingsini-by-hand) if you'd rather edit the file yourself.
 - **Exported files never contain passwords.** The Server Password and Admin Password stay in the panel.
 - **Rates are multipliers.** `1` is the game's normal value. `2` doubles it and `0.5` halves it. Each setting below says which way "higher" goes.
 

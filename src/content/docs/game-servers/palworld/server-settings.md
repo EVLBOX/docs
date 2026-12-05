@@ -58,7 +58,34 @@ Passwords are never included in an exported file, and any passwords in an import
 
 ## Editing PalWorldSettings.ini by hand
 
-Game Config rebuilds `PalWorldSettings.ini` every time the server starts. Any setting it manages is written from the panel, so hand edits to that setting are replaced on the next start. Make your changes on the Game Config page instead.
+By default, Game Config rebuilds `PalWorldSettings.ini` every time the server starts, so anything you change in the file by hand is replaced. If you'd rather edit the file yourself, switch Game Config to manual mode.
+
+### Switch to manual mode
+
+1. In Game Config, open the **Advanced** category and scroll to the **Settings file** card at the end.
+2. Click **Edit the file myself**, then **Yes, I will edit the file**. Any unsaved changes on the page are discarded.
+3. Stop the server, open **Files** and edit `Pal/Saved/Config/LinuxServer/PalWorldSettings.ini` (`Pal/Saved/Config/WindowsServer/PalWorldSettings.ini` on a [Proton server](/docs/game-servers/palworld/install-mods/)). Save it, then start the server.
+
+:::caution
+Only edit the file while the server is stopped. The game writes the file when it shuts down, so changes made while it's running can be lost.
+:::
+
+In manual mode, gameplay settings come from the file. The panel still sets these on every start, and they are the only settings left on the Game Config page:
+
+- Server Name, Max Players, Server Password and Admin Password
+- Community Server (Public Lobby), Crossplay Platforms and Public IP
+- Auto Update and Multithreading Launch Options
+- Your server's ports
+
+Edits to those in the file are replaced, so change them on the Game Config page. When the server starts, the console confirms with `[EVLBOX] Settings mode is manual`.
+
+### Switch back
+
+Click **Let Game Config manage it** on the **Settings file** card, then **Yes, manage it for me**. At the next start the file is rebuilt from the Game Config page, and your hand edits are replaced.
+
+:::tip
+To keep your hand edits, switch back first, then use **Import** to paste in your file's text and save before you restart. See [Move settings between servers](#move-settings-between-servers).
+:::
 
 ## If a setting doesn't take effect
 

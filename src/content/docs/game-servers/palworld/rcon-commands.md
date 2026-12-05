@@ -9,6 +9,10 @@ You can manage your Palworld server from the **Console** page in the Nitro Panel
 
 Type `help` at any time to see the list of commands.
 
+:::tip
+To kick, ban or message players with buttons instead of commands, use the [Players & Map page](/docs/game-servers/palworld/manage-players/).
+:::
+
 ## Commands
 
 | Command | What it does |

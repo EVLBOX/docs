@@ -90,7 +90,7 @@ These three settings are on the **Updates & saves** tab of Game Config, and only
 | **Console Log Output** | On | Runs the game's console build so its log reaches your panel console. Leave on unless the server misbehaves |
 | **Show Player Joins/Leaves** | On | Reports joins and leaves in the console every 30 seconds |
 
-Everything else is configured the same way as on the Linux egg. See [How to Change Server Settings](/docs/game-servers/palworld/server-settings/). Don't edit `Pal/Saved/Config/WindowsServer/PalWorldSettings.ini` by hand, because it's rebuilt from Game Config on every start.
+Everything else is configured the same way as on the Linux egg. See [How to Change Server Settings](/docs/game-servers/palworld/server-settings/). Game Config rebuilds `Pal/Saved/Config/WindowsServer/PalWorldSettings.ini` on every start, so hand edits are replaced unless you switch to [manual mode](/docs/game-servers/palworld/server-settings/#editing-palworldsettingsini-by-hand).
 
 ## Chat logging
 
