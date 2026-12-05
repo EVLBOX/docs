@@ -1,52 +1,54 @@
 ﻿---
-title: "How to Setup RCON Commands"
-description: "Instructions on how to reinstall the server and use RCON commands"
+title: "Console Commands"
+description: "Manage your Palworld server from the Nitro Panel console: list players, kick and ban, broadcast messages, save and shut down."
 ---
 
+You can manage your Palworld server from the **Console** page in the Nitro Panel without joining the game. Type a command in the box under the console output and press **Enter**.
 
-The console window in the Nitro Control Panel will now issue RCON commands to your Palworld Server. Follow the steps below to use RCON commands. 
+![The console page with the command box](/docs/palworld/panel/console-start-stop.png)
 
-## How to Reinstall your server
-To take advantage of these new features, you will need to reinstall your server.
+Type `help` at any time to see the list of commands.
+
+## Commands
+
+| Command | What it does |
+|---|---|
+| `help` | Lists the console commands. |
+| `players` | Lists who is online, with their level, ping and user ID. |
+| `info` | Shows the game version, server name, players online, server FPS, the in-game day and uptime. |
+| `settings` | Shows the settings the game is using right now. Handy for checking that a change on the Game Config page took effect. |
+| `save` | Saves the world now. |
+| `broadcast <message>` | Sends a message to every player in game. Spaces are fine. |
+| `kick <user id> [reason]` | Kicks a player. They can rejoin. |
+| `ban <user id> [reason]` | Bans a player. |
+| `unban <user id>` | Lifts a ban. |
+| `shutdown [seconds] [message]` | Warns players, saves and stops the server. With no number it waits 15 seconds. |
+
+Get user IDs from the `players` command. For example:
+
+```
+players
+kick steam_76561198000000000 Please read the rules
+broadcast Restarting in 5 minutes for the update
+```
+
+![A broadcast sent from the console](/docs/palworld/panel/console-broadcast.png)
+
 :::tip
-These updates will not write over your saves or player data.
+The **Stop** button saves the world and shuts the server down cleanly too, so you don't need to type `save` first.
 :::
-1. Login to the Nitro Panel and go to the settings tab. 
 
-![reinstall.png](/docs/palworld/reinstall.png)
+## Reading the console
 
-2. There is a warning message about backing up data. Automatic server backups should be running for your server but you can check when the last backup ran under the backups tab. 
+Palworld prints very little on its own, so the panel adds its own status lines starting with `[EVLBOX]`. When you start the server, look for:
 
-![palworldbackups.png](/docs/palworld/palworldbackups.png)
+- `[EVLBOX] Settings applied` once your Game Config settings are written.
+- `[EVLBOX] Server is up` once players can join.
 
-3. Click Reinstall Server and Yes, Reinstall on the pop up message
+![Console output of a server starting](/docs/palworld/panel/console-server-up.png)
 
-![reinstall_confirm.png](/docs/palworld/reinstall_confirm.png)
+The console also warns you here if a setting couldn't be used, or if your world is ignoring your settings because of a `WorldOption.sav` file. See [If a setting doesn't take effect](/docs/game-servers/palworld/server-settings/#if-a-setting-doesnt-take-effect).
 
-4. You will see message that the installer is running, when complete it will return to the settings screen. 
+## In-game admin commands
 
-![wait_screen.png](/docs/palworld/wait_screen.png)
-
-5. Go to the console tab and check to see if you server is running. If it is offline, click start to bring it online. 
-
-
-## RCON Commands
-1. Login to the Nitro Panel and Click on Console 
-2. With the update, you will now see a line to enter commands. 
-
-![enter_commands_.png](/docs/palworld/enter_commands_.png)
-
-3. You can now type in any of the commands listed below and they will list information in the console logs or display messages in game. 
-![broadcast_console.png](/docs/palworld/broadcast_console.png)
-![broadcast_message.png](/docs/palworld/broadcast_message.png)
-
-Shutdown [Seconds] [MessageText] – Shut down the server with the indicated time
-DoExit – Shut down the server immediately after using the command
-Broadcast [MessageText] – Broadcast a message to all players (Does not allow spaces in text) 
-KickPlayer [SteamID] – Kick a player
-BanPlayer [SteamID] – Ban a player
-ShowPlayers – List all players on the server
-Info – Shows server name, current game version, and more.
-Save – Save all data from your world
-
-[Get your own Palworld Server](https://evlbox.com/amazing-palworld-hosting-6gb-ram/)
+Commands such as teleporting only work in game. See [Admin Commands](/docs/game-servers/palworld/admin-commands/) for how to become an admin and the full list.

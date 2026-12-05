@@ -1,6 +1,6 @@
 ﻿---
 title: "Palworld Hosting"
-description: "Host your Palworld server with EVLBOX. Guides for connecting, server settings, admin commands, save management, RCON, and Xbox support."
+description: "Host your Palworld server with EVLBOX. Guides for connecting, server settings, admin commands, save management, console commands, and Xbox support."
 head:
   - tag: meta
     attrs:
@@ -13,7 +13,7 @@ head:
   - tag: meta
     attrs:
       property: "og:description"
-      content: "Host your Palworld server with EVLBOX. Guides for connecting, server settings, admin commands, save management, RCON, and Xbox support."
+      content: "Host your Palworld server with EVLBOX. Guides for connecting, server settings, admin commands, save management, console commands, and Xbox support."
   - tag: meta
     attrs:
       property: "og:image"
@@ -41,7 +41,7 @@ head:
   - tag: meta
     attrs:
       name: "twitter:description"
-      content: "Host your Palworld server with EVLBOX. Guides for connecting, server settings, admin commands, save management, RCON, and Xbox support."
+      content: "Host your Palworld server with EVLBOX. Guides for connecting, server settings, admin commands, save management, console commands, and Xbox support."
   - tag: meta
     attrs:
       name: "twitter:image"
@@ -54,7 +54,7 @@ head:
     attrs:
       type: "application/ld+json"
     content: |
-      {"@context":"http://schema.org","@type":"Article","headline":"Palworld Server Hosting | Catch & Battle with EVLBOX","description":"Host your Palworld server with EVLBOX. Guides for connecting, server settings, admin commands, save management, RCON, and Xbox support.","url":"https://evlbox.com/docs/game-servers/palworld/","image":"https://evlbox.com/docs/palworld/palworld_header.jpg","imageAlt":"Palworld Game Header","author":{"@type":"Organization","name":"EVLBOX","url":"https://evlbox.com"},"publisher":{"@type":"Organization","name":"EVLBOX","logo":{"@type":"ImageObject","url":"https://evlbox.com/docs/favicon.png"}}}
+      {"@context":"http://schema.org","@type":"Article","headline":"Palworld Server Hosting | Catch & Battle with EVLBOX","description":"Host your Palworld server with EVLBOX. Guides for connecting, server settings, admin commands, save management, console commands, and Xbox support.","url":"https://evlbox.com/docs/game-servers/palworld/","image":"https://evlbox.com/docs/palworld/palworld_header.jpg","imageAlt":"Palworld Game Header","author":{"@type":"Organization","name":"EVLBOX","url":"https://evlbox.com"},"publisher":{"@type":"Organization","name":"EVLBOX","logo":{"@type":"ImageObject","url":"https://evlbox.com/docs/favicon.png"}}}
 ---
 
 
@@ -67,15 +67,16 @@ head:
 - [Connect to your Server](/docs/game-servers/palworld/connect-to-server/)
 - [Change your Server Name and Password](/docs/game-servers/palworld/server-name-and-password/)
 - [Change your Server Settings](/docs/game-servers/palworld/server-settings/)
+- [Server Settings Reference](/docs/game-servers/palworld/settings-reference/)
 - [Admin Commands](/docs/game-servers/palworld/admin-commands/)
 - [Install Mods](/docs/game-servers/palworld/install-mods/)
 - [Delete and Archive Save Data](/docs/game-servers/palworld/delete-and-archive-saves/)
 - [Change your Server RAM and CPU](/docs/game-servers/palworld/change-server-specs/)
 - [Migrate Save Data](/docs/game-servers/palworld/migrate-save-data/)
 - [Restore Saves from Backup Data](/docs/game-servers/palworld/restore-saves/)
-- [Enable Automatic Updates](/docs/game-servers/palworld/update-server/)
-- [Schedule Automatic Server Starts](/docs/game-servers/palworld/scheduled-start/)
-- [Setup RCON Commands](/docs/game-servers/palworld/rcon-commands/)
+- [Update your Server](/docs/game-servers/palworld/update-server/)
+- [Schedule Server Restarts](/docs/game-servers/palworld/scheduled-start/)
+- [Console Commands](/docs/game-servers/palworld/rcon-commands/)
 - [Console Crossplay: Xbox and PS5](/docs/game-servers/palworld/xbox-server/)
 
 ## Updates

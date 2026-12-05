@@ -1,47 +1,52 @@
 ﻿---
-title: "How to Schedule Automatic Server Start"
-description: "How to setup automatic server start on your palworld server"
+title: "How to Schedule Server Restarts"
+description: "Set up a schedule in the Nitro Panel to restart your Palworld server every few hours or at the same time each day."
 ---
 
-Several people have been experiencing issues from memory leaks, one potential fix for this is to create a schedule to automatically start the server every 8-12 hours. 
-If patches or new versions are released, your server will need to be restarted. You can also schedule automatic restarts to run at a specific time each day. 
+A scheduled restart keeps your Palworld server fresh and picks up game updates without you having to remember. Each restart also [checks for an update](/docs/game-servers/palworld/update-server/).
 
+## Create a schedule
 
-## How to Create a Scheudule 
-1. Log in to the nitro panel and click on Schedules. 
-2. Click Create Schedule 
-	
-  - Enter in a schedule name
-  - Enter a number value for minutes (0-59) It will run at this many minutes past the hour
-  - The number of hours for how often you want the task to run (i.e. */8 )
-  - Unselect "Only when the server is online"
-	- Click Create
-  
-![server_start_8_hours.png](/docs/palworld/server_start_8_hours.png)
+1. Log in to the [Nitro Panel](https://nitro.evlbox.com) and open **Schedules** in the server menu.
+2. Click **Create Schedule** and fill it in:
+   - **Name**: anything that helps you recognise it, such as `Restart every 8 hours`.
+   - **Minute** and **Hour**: when it runs. See the examples below.
+   - Leave the day, month and weekday fields as `*` to run every day.
+3. Click **Create Schedule**.
 
-3. You will now see the schedule displayed on the screen 
+   ![Creating a schedule that runs every 8 hours](/docs/palworld/panel/schedules-create.png)
 
-![active_schedule_15.png](/docs/palworld/active_schedule_15.png)
+### When it runs
 
-4. Click on the schedule and create a new task 
-	
-  - Select Send power action
-  - Under Payload, select Start the server
-  - Create the task 
+The **Minute** and **Hour** fields use a 24-hour clock in your panel's time zone.
 
-![create_start_task_2.png](/docs/palworld/create_start_task_2.png)
+| To run | Minute | Hour |
+|---|---|---|
+| Every 8 hours, on the hour | `0` | `*/8` |
+| Every 12 hours | `0` | `*/12` |
+| Every day at 8:15 am | `15` | `8` |
+| Every day at 8:15 pm | `15` | `20` |
 
-5. The panel will now show the schedule, when it is set to run next, and the action it will perform. You can manually run the task from this panel. Or if you would like to have it run at a different time, you can edit the schedule or delete it if no longer needed. 
+![Creating a schedule that runs every day at 8:15](/docs/palworld/panel/schedules-create-daily.png)
 
-![active_start_schedule_run_2.png](/docs/palworld/active_start_schedule_run_2.png)
+## Add the restart task
 
+A schedule does nothing until you give it a task.
 
-## How to Create a Schedule to run at the same time everyday
-If the developer releases updates or changes around the same time of day for your game, you may want to create a schedule to restart your server automatically so the changes get applied before you try to log in. 
-1. If you would like to have a set time for when your server restarts run, you can also enter in a specific time using a 24 hour clock.
-2. For example if you would like your server to restart at 8:15 am every day, Remove any asterisks from the field and enter 15, and 8 in the minute and hour fields. If you would like to have it run at 8:15 pm, enter a 15, and 20 in the minute and hour fields. 
+1. Click your new schedule to open it, then click **New Task**.
+2. Set **Action** to **Send power action** and **Payload** to **Restart the server**.
+3. Click **Create Task**.
 
-![schedule_same_time.png](/docs/palworld/schedule_same_time.png)
+   ![A task that restarts the server](/docs/palworld/panel/schedules-task.png)
 
-3. Click create schedule and if you click on the details, the "Next Run" will confirm the time you have entered. 
-4. Add a task to send power action to start or restart your server. 
+The schedule now shows its task and when it will run next. Use **Run Now** to test it, or edit or delete the schedule at any time.
+
+![A schedule with its restart task and next run time](/docs/palworld/panel/schedules-detail.png)
+
+:::tip
+Players get kicked when the server restarts. Pick a time when nobody is usually on, or send a warning first by adding a **Send command** task before the restart, such as `broadcast Restarting in 5 minutes`, and give the restart task a **Time Offset** of 300 seconds. See [Console Commands](/docs/game-servers/palworld/rcon-commands/).
+:::
+
+## Start the server if it's stopped
+
+To have the server start again after a crash, make a second schedule with a **Start the server** power action, and turn off **Only When Server Is Online** so it runs while the server is stopped.
