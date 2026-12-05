@@ -19,15 +19,15 @@ You need the world's `0` folder from `Pal/Saved/SaveGames`, as a `.zip` or `.tar
 ## 2. Upload it
 
 1. Log in to the [Nitro Panel](https://nitro.evlbox.com) and stop your server.
-2. Open the **File Manager** and go to `Pal/Saved/SaveGames`.
+2. Open **Files** in the server menu and go to `Pal/Saved/SaveGames`.
 3. If there's already a `0` folder, archive it first if you want to keep it, then delete it. See [How to Delete and Archive Saved Game Data](/docs/game-servers/palworld/delete-and-archive-saves/).
 4. Click **Upload** and pick your `.zip` or `.tar.gz` file.
 
-   ![The Upload button in the File Manager](/docs/palworld/panel/files-upload.png)
+   <img src="/docs/palworld/panel/files-upload.png" alt="The Upload button in Files" width="1170" height="72" loading="lazy" />
 
 5. Open the file's menu and choose **Unarchive**. You should now have a `0` folder.
 
-   ![An archive's menu with Unarchive](/docs/palworld/panel/files-archive-menu.png)
+   <img src="/docs/palworld/panel/files-archive-menu.png" alt="An archive's menu with Unarchive" width="1170" height="443" loading="lazy" />
 
    :::note
    Check that `Pal/Saved/SaveGames/0` holds a folder with a long name made of letters and numbers. If your archive unpacked as `0/0/...` or as that long-named folder on its own, move things so the long-named folder sits directly inside `0`.
@@ -37,17 +37,17 @@ You need the world's `0` folder from `Pal/Saved/SaveGames`, as a `.zip` or `.tar
 
 Palworld picks the world by the name of that long-named folder, so the server needs to know it.
 
-1. Open `0`, then open the long-named folder inside it. Copy its name from the path at the top of the File Manager.
+1. Open `0`, then open the long-named folder inside it. Copy its name from the path at the top of the page.
 
-   ![The world folder's name in the File Manager path](/docs/palworld/panel/files-world-folder.png)
+   <img src="/docs/palworld/panel/files-world-folder.png" alt="The world folder's name in the path" width="1170" height="222" loading="lazy" />
 
 2. Go to `Pal/Saved/Config/LinuxServer` and open `GameUserSettings.ini`. On a [Proton server](/docs/game-servers/palworld/install-mods/) the folder is `Pal/Saved/Config/WindowsServer` instead.
 
-   ![GameUserSettings.ini in the config folder](/docs/palworld/panel/files-config-folder.png)
+   <img src="/docs/palworld/panel/files-config-folder.png" alt="GameUserSettings.ini in the config folder" width="1170" height="987" loading="lazy" />
 
-3. Find the line that starts with `DedicatedServerName=`. Replace everything after the `=` with the name you copied, then save the file.
+3. Find the line that starts with `DedicatedServerName=`. Replace everything after the `=` with the name you copied, then click **Save Content**.
 
-   ![DedicatedServerName in GameUserSettings.ini](/docs/palworld/panel/files-gameusersettings.png)
+   <img src="/docs/palworld/panel/files-gameusersettings.png" alt="DedicatedServerName in GameUserSettings.ini" width="1170" height="710" loading="lazy" />
 
 4. Start your server, then join to check your world is there.
 

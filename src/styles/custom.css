@@ -224,6 +224,13 @@ hr,
   border-radius: 10px;
 }
 
+/* Screenshots taken at 2x carry width/height attributes at half their pixel
+   size. Keep them responsive: never wider than the column, ratio kept. */
+.sl-markdown-content img[width] {
+  max-width: 100%;
+  height: auto;
+}
+
 /* ===== NOTE / TIP / CAUTION / DANGER BOXES ===== */
 /* Tuned to the evlbox.com palette. The "low" tint is the colour mixed into
    the page background, so the boxes sit on the page instead of fighting it. */

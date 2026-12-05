@@ -12,7 +12,7 @@ If you are running into issues with memory leaks or need more processing power t
 
 - Log in to the [Nitro Panel](https://nitro.evlbox.com) and open your server's **Console**. It shows your CPU, RAM and disk use in real time. If you're often close to the limit, consider upgrading.
 
-![CPU, RAM and disk use on the console page](/docs/palworld/panel/console-resources.png)
+<img src="/docs/palworld/panel/console-resources.png" alt="CPU, RAM and disk use on the console page" width="373" height="584" loading="lazy" />
 
 - This information can also be seen in the EVL box portal. Once you login, click on the dashboard, click manage on your server and the information is under Configurable Options.
 

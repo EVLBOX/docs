@@ -11,7 +11,7 @@ description: "How to change your Palworld server's name, description and join pa
    - **Server Description**: the line shown under the name.
    - **Server Password**: the password players need to join. Leave it empty to let anyone join.
 
-   ![Server Name and Server Password in Game Config](/docs/palworld/panel/gameconfig-server-group.png)
+   <img src="/docs/palworld/panel/gameconfig-server-group.png" alt="Server Name and Server Password in Game Config" width="1166" height="487" loading="lazy" />
 
 3. Click **Save and restart** (or **Save changes** if the server is stopped, then start it).
 

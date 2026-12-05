@@ -10,7 +10,7 @@ Admin commands let you kick and ban players, teleport, broadcast messages and sh
 You need your server's **Admin Password** to become an admin in game.
 
 - **To set your own**, open **Game Config** in the Nitro Panel, go to the **Server** tab, and fill in **Admin Password**. Then restart the server. See [How to Change Server Settings](/docs/game-servers/palworld/server-settings/).
-- **If you left it empty**, your server made a random one for you. Open the **File Manager** and open the file `.evlbox-admin-password` in the top folder to see it.
+- **If you left it empty**, your server made a random one for you. Open **Files** in the server menu and open the file `.evlbox-admin-password` in the top folder to see it.
 
 :::caution
 Anyone who knows the admin password can make themselves an admin on your server. Keep it to yourself and the people you trust.

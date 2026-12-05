@@ -5,7 +5,7 @@ description: "Manage your Palworld server from the Nitro Panel console: list pla
 
 You can manage your Palworld server from the **Console** page in the Nitro Panel without joining the game. Type a command in the box under the console output and press **Enter**.
 
-![The console page with the command box](/docs/palworld/panel/console-start-stop.png)
+<img src="/docs/palworld/panel/console-start-stop.png" alt="The console page with the command box" width="1186" height="760" loading="lazy" />
 
 Type `help` at any time to see the list of commands.
 
@@ -32,7 +32,7 @@ kick steam_76561198000000000 Please read the rules
 broadcast Restarting in 5 minutes for the update
 ```
 
-![A broadcast sent from the console](/docs/palworld/panel/console-broadcast.png)
+<img src="/docs/palworld/panel/console-broadcast.png" alt="A broadcast sent from the console" width="802" height="684" loading="lazy" />
 
 :::tip
 The **Stop** button saves the world and shuts the server down cleanly too, so you don't need to type `save` first.
@@ -45,7 +45,7 @@ Palworld prints very little on its own, so the panel adds its own status lines s
 - `[EVLBOX] Settings applied` once your Game Config settings are written.
 - `[EVLBOX] Server is up` once players can join.
 
-![Console output of a server starting](/docs/palworld/panel/console-server-up.png)
+<img src="/docs/palworld/panel/console-server-up.png" alt="Console output of a server starting" width="802" height="1024" loading="lazy" />
 
 The console also warns you here if a setting couldn't be used, or if your world is ignoring your settings because of a `WorldOption.sav` file. See [If a setting doesn't take effect](/docs/game-servers/palworld/server-settings/#if-a-setting-doesnt-take-effect).
 

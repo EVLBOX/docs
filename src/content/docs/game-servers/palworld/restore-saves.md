@@ -18,15 +18,15 @@ Your server is backed up automatically. How often depends on how many backup slo
 1. Log in to the [Nitro Panel](https://nitro.evlbox.com) and stop your server.
 2. Open **Backups** in the server menu.
 
-   ![The Backups page](/docs/palworld/panel/backups-list.png)
+   <img src="/docs/palworld/panel/backups-list.png" alt="The Backups page" width="1170" height="250" loading="lazy" />
 
 3. Open the menu next to the backup you want and choose **Restore**.
 
-   ![A backup's menu with Restore](/docs/palworld/panel/backups-restore-menu.png)
+   <img src="/docs/palworld/panel/backups-restore-menu.png" alt="A backup's menu with Restore" width="1186" height="250" loading="lazy" />
 
-4. Leave the option to delete all files before restoring **unticked**, then click **Restore**.
+4. Leave **Delete all files before restoring backup** unticked, then click **Restore**.
 
-   ![The restore confirmation](/docs/palworld/panel/backups-restore-dialog.png)
+   <img src="/docs/palworld/panel/backups-restore-dialog.png" alt="The restore confirmation" width="632" height="326" loading="lazy" />
 
    :::caution
    Backups hold your world and settings, not the game itself. If you delete all files first, the server has no game files left to run.
@@ -39,7 +39,7 @@ Your server is backed up automatically. How often depends on how many backup slo
 Each time a restart brings in a new Palworld version, your server copies your world before the new version opens it. The three newest copies are kept in the `evlbox-backups` folder, named with the date, time and old game build, for example `before-update-20261215-093000-build12345678.tar.gz`.
 
 1. Stop your server.
-2. In the **File Manager**, open `Pal/Saved/SaveGames` and rename the `0` folder (for example to `0-broken`), so you still have it if you need it.
+2. In **Files**, open `Pal/Saved/SaveGames` and rename the `0` folder (for example to `0-broken`), so you still have it if you need it.
 3. Open `evlbox-backups` and move the copy you want to the top folder of your server.
 4. In the top folder, open the copy's menu and choose **Unarchive**. It unpacks into `Pal/Saved/SaveGames/0`.
 5. Start the server.

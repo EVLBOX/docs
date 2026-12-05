@@ -18,7 +18,7 @@ Characters are tied to the platform account they were created on. If a player sw
 | Community Server (Public Lobby) | On |
 | Crossplay Platforms | Everyone |
 
-![Community Server and Crossplay Platforms in Game Config](/docs/palworld/panel/gameconfig-crossplay.png)
+<img src="/docs/palworld/panel/gameconfig-crossplay.png" alt="Community Server and Crossplay Platforms in Game Config" width="1166" height="270" loading="lazy" />
 
 :::tip
 Crossplay Platforms allows everyone by default. To restrict it, pick another option, such as **Xbox and PS5** for a console-only server.

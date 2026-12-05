@@ -15,7 +15,7 @@ Automatic updates are on by default, and we recommend leaving them on.
 2. Open the **Updates & saves** tab.
 3. Turn **Auto Update** on or off.
 
-   ![The Updates & saves tab in Game Config](/docs/palworld/panel/gameconfig-updates.png)
+   <img src="/docs/palworld/panel/gameconfig-updates.png" alt="The Updates & saves tab in Game Config" width="1166" height="542" loading="lazy" />
 
 4. Save, then restart the server.
 
@@ -29,7 +29,7 @@ When a restart brings in a new game version, your server saves a copy of your wo
 [EVLBOX] Palworld was updated (build 1234567 to 1234890). A copy of your world from before the update is in evlbox-backups/...
 ```
 
-These copies are in the `evlbox-backups` folder in the **File Manager**. The three newest are kept. If an update damages your world, you can restore one of them. See [How to Restore Saves](/docs/game-servers/palworld/restore-saves/).
+These copies are in the `evlbox-backups` folder in **Files**. The three newest are kept. If an update damages your world, you can restore one of them. See [How to Restore Saves](/docs/game-servers/palworld/restore-saves/).
 
 ## Restart on a schedule
 
