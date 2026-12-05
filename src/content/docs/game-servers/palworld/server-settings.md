@@ -75,6 +75,7 @@ In manual mode, gameplay settings come from the file. The panel still sets these
 - Server Name, Max Players, Server Password and Admin Password
 - Community Server (Public Lobby), Crossplay Platforms and Public IP
 - Auto Update and Multithreading Launch Options
+- Live Map Data and Live Map Data Refresh (seconds)
 - Your server's ports
 
 Edits to those in the file are replaced, so change them on the Game Config page. When the server starts, the console confirms with `[EVLBOX] Settings mode is manual`.
@@ -94,5 +95,5 @@ To keep your hand edits, switch back first, then use **Import** to paste in your
 - **Worlds moved from single-player or co-op** may have a `WorldOption.sav` file in the save folder. While it exists, Palworld ignores most gameplay settings and the console warns you about it. Delete or rename that file in **Files**, then restart.
 
 :::caution
-Settings apply to your existing world. To start a fresh world with your new settings, see [How to Delete and Archive Save Data](/docs/game-servers/palworld/delete-and-archive-saves/).
+Settings apply to your existing world. To start a fresh world with your new settings, see [Start a fresh world](/docs/game-servers/palworld/world-saves/#start-a-fresh-world).
 :::

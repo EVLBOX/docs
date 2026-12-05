@@ -1,11 +1,61 @@
 ﻿---
-title: "Admin Commands"
-description: "How to become an admin on your Palworld server and the in-game admin commands you can use."
+title: "Admin and Console Commands"
+description: "Manage your Palworld server with commands: kick, ban, broadcast, save and shut down from the Nitro Panel console or in game as an admin."
 ---
 
-Admin commands let you kick and ban players, teleport, broadcast messages and shut the server down from inside the game. You can also run most of them from the panel console without joining the game. See [Console Commands](/docs/game-servers/palworld/rcon-commands/), or use the [Players & Map page](/docs/game-servers/palworld/manage-players/) to kick, ban and message players with a click.
+There are three ways to manage players and your server on Palworld:
 
-## Find or set your admin password
+- **[Players & Map](/docs/game-servers/palworld/manage-players/)** in the Nitro Panel: kick, ban and message players with buttons.
+- **[The panel console](#console-commands)**: type commands without joining the game.
+- **[In game](#in-game-admin-commands)**: become an admin with your admin password, then type commands in chat. You need this for things like teleporting.
+
+## Console commands
+
+Open the **Console** page in the [Nitro Panel](https://nitro.evlbox.com), type a command in the box under the console output and press **Enter**. Type `help` at any time to see the list.
+
+<img src="/docs/palworld/panel/console-start-stop.png" alt="The console page with the command box" width="1186" height="760" loading="lazy" />
+
+| Command | What it does |
+|---|---|
+| `help` | Lists the console commands. |
+| `players` | Lists who is online, with their level, ping and user ID. |
+| `info` | Shows the game version, server name, players online, server FPS, the in-game day and uptime. |
+| `settings` | Shows the settings the game is using right now. Handy for checking that a change on the Game Config page took effect. |
+| `save` | Saves the world now. |
+| `broadcast <message>` | Sends a message to every player in game. Spaces are fine. |
+| `kick <user id> [reason]` | Kicks a player. They can rejoin. |
+| `ban <user id> [reason]` | Bans a player. |
+| `unban <user id>` | Lifts a ban. |
+| `shutdown [seconds] [message]` | Warns players, saves and stops the server. With no number it waits 15 seconds. |
+
+Get user IDs from the `players` command. For example:
+
+```
+players
+kick steam_76561198000000000 Please read the rules
+broadcast Restarting in 5 minutes for the update
+```
+
+<img src="/docs/palworld/panel/console-broadcast.png" alt="A broadcast sent from the console" width="802" height="684" loading="lazy" />
+
+:::tip
+The **Stop** button saves the world and shuts the server down cleanly too, so you don't need to type `save` first.
+:::
+
+### Reading the console
+
+Palworld prints very little on its own, so the panel adds its own status lines starting with `[EVLBOX]`. When you start the server, look for:
+
+- `[EVLBOX] Settings applied` once your Game Config settings are written.
+- `[EVLBOX] Server is up` once players can join.
+
+<img src="/docs/palworld/panel/console-server-up.png" alt="Console output of a server starting" width="802" height="1024" loading="lazy" />
+
+The console also warns you here if a setting couldn't be used, or if your world is ignoring your settings because of a `WorldOption.sav` file. See [If a setting doesn't take effect](/docs/game-servers/palworld/server-settings/#if-a-setting-doesnt-take-effect).
+
+## In-game admin commands
+
+### Find or set your admin password
 
 You need your server's **Admin Password** to become an admin in game.
 
@@ -16,7 +66,7 @@ You need your server's **Admin Password** to become an admin in game.
 Anyone who knows the admin password can make themselves an admin on your server. Keep it to yourself and the people you trust.
 :::
 
-## Become an admin in game
+### Become an admin
 
 1. Join your server in Palworld.
 2. Press **Enter** to open the chat.
@@ -28,7 +78,7 @@ If it worked, you'll see a SYSTEM message confirming you are now an admin.
 
 You need to do this again each time you join the server.
 
-## Admin commands
+### Commands
 
 Type these in the in-game chat after you've become an admin.
 
@@ -48,5 +98,5 @@ Type these in the in-game chat after you've become an admin.
 | `/ToggleSpectate` | Switches you in and out of spectator mode. |
 
 :::tip
-To find a player's ID, open the [Players & Map page](/docs/game-servers/palworld/manage-players/) or type `players` in the panel console. Both list everyone online with their user ID. For Steam players, the number after `steam_` is their Steam ID.
+To find a player's ID, open [Players & Map](/docs/game-servers/palworld/manage-players/) or type `players` in the panel console. Both list everyone online with their user ID. For Steam players, the number after `steam_` is their Steam ID.
 :::

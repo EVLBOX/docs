@@ -27,8 +27,8 @@ The server name and your world are separate. Renaming the server doesn't change 
 
 ## Join a password-protected server
 
-On Palworld's join screen, players tick the password check box before connecting, and the game asks them for the password.
+When joining by address, players tick **Enter password** next to the address box before clicking **Connect**, and the game asks them for the password. In the Community Servers list, a password-protected server has a lock icon, and the game asks for the password when they join.
 
-![The password check box in Palworld's join screen](/docs/palworld/server_check_box.png)
+<img src="/docs/palworld/game/join-address.png" alt="Enter password ticked next to the address box" width="429" height="40" loading="lazy" />
 
-See [Connect to your Palworld Server](/docs/game-servers/palworld/connect-to-server/) for how to join by address.
+See [Connect to your Palworld Server](/docs/game-servers/palworld/connect-to-server/) for both ways to join.

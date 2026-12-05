@@ -184,7 +184,7 @@ Base limits, building durability and guild rules.
 
 <h2 id="hosting">Updates & saves</h2>
 
-Game updates, autosave and how the server is launched.
+Game updates, autosave, live map data and how the server is launched.
 
 | Setting | Default | What it does |
 |---|---|---|
@@ -195,6 +195,8 @@ Game updates, autosave and how the server is launched.
 | Mod Loader (UE4SS) | On | **Proton servers only.** Installs the UE4SS mod loader so Windows Palworld mods work. To get a clean server without mods, turn it off and reinstall the server. |
 | Console Log Output | On | **Proton servers only.** Shows the game log in the panel console. If the server misbehaves, turn it off to run the standard build. |
 | Show Player Joins/Leaves | On | **Proton servers only.** Shows players joining and leaving in the console. The server checks every 30 seconds. |
+| Live Map Data | Off | Reports where players, Pals and bases are, so [Players & Map](/docs/game-servers/palworld/manage-players/#turn-on-live-map-data) can show guilds and bases. Can cost some performance and uses more data on a busy server. |
+| Live Map Data Refresh (seconds) | 20 | How often guilds and bases refresh on the map, from 0 to 3600. Lower is fresher but adds load. Player positions aren't affected. |
 
 <h2 id="advanced">Advanced</h2>
 

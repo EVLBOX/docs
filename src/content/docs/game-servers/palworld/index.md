@@ -69,16 +69,12 @@ head:
 - [Change your Server Settings](/docs/game-servers/palworld/server-settings/)
 - [Server Settings Reference](/docs/game-servers/palworld/settings-reference/)
 - [Manage Players](/docs/game-servers/palworld/manage-players/)
-- [Admin Commands](/docs/game-servers/palworld/admin-commands/)
+- [Admin and Console Commands](/docs/game-servers/palworld/admin-commands/)
 - [Install Mods](/docs/game-servers/palworld/install-mods/)
-- [Delete and Archive Save Data](/docs/game-servers/palworld/delete-and-archive-saves/)
-- [Change your Server RAM and CPU](/docs/game-servers/palworld/change-server-specs/)
-- [Migrate Save Data](/docs/game-servers/palworld/migrate-save-data/)
-- [Restore Saves from Backup Data](/docs/game-servers/palworld/restore-saves/)
-- [Update your Server](/docs/game-servers/palworld/update-server/)
-- [Schedule Server Restarts](/docs/game-servers/palworld/scheduled-start/)
-- [Console Commands](/docs/game-servers/palworld/rcon-commands/)
+- [Back Up, Restore and Move Your World](/docs/game-servers/palworld/world-saves/)
+- [Updates and Scheduled Restarts](/docs/game-servers/palworld/update-server/)
 - [Console Crossplay: Xbox and PS5](/docs/game-servers/palworld/xbox-server/)
+- [Change your Server RAM and CPU](/docs/billing/change-server-specs/)
 
 ## Updates
 
@@ -86,12 +82,12 @@ head:
 **12/4/26**
 Your Palworld server got a big upgrade, with two new pages in the Nitro Panel:
 
-- **Players & Map** shows who is online, their guilds and bases, and where everyone is on a live map. Kick, ban and message players without joining the game. See [Manage Players](/docs/game-servers/palworld/manage-players/).
+- **Players & Map** shows who is online and where everyone is on a live map. Turn on Live Map Data in Game Config to see guilds and bases too. Kick, ban and message players without joining the game. See [Manage Players](/docs/game-servers/palworld/manage-players/).
 - **Game Config** puts every server setting in one place, with search, presets and import/export. See [Change your Server Settings](/docs/game-servers/palworld/server-settings/) and the [Settings Reference](/docs/game-servers/palworld/settings-reference/).
 
 <img src="/docs/palworld/panel/players-map-zoomed.png" alt="The Players & Map page showing a player and their guild's base" width="585" height="332" loading="lazy" />
 
-The server itself has new tricks too: it saves a copy of your world before every game update, has new [console commands](/docs/game-servers/palworld/rcon-commands/), and can run as a modded Windows (Proton) server through Egg Changer. See [Install Mods](/docs/game-servers/palworld/install-mods/).
+The server itself has new tricks too: it saves a copy of your world before every game update, has new [console commands](/docs/game-servers/palworld/admin-commands/#console-commands), and can run as a modded Windows (Proton) server through Egg Changer. See [Install Mods](/docs/game-servers/palworld/install-mods/).
 
 **7/8/26**
 Console crossplay is here! Your server can now be joined from Xbox, PS5, and Mac in addition to Steam. Turn on the new "Community Server (Public Lobby)" setting in the Startup tab so console players can find your server in the in-game Community Servers browser. See the updated [Console Crossplay guide](/docs/game-servers/palworld/xbox-server/) for full steps. Every server setting from PalWorldSettings.ini is now also editable from the Startup tab - see [Change your Server Settings](/docs/game-servers/palworld/server-settings/).

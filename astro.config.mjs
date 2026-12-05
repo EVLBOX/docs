@@ -25,6 +25,14 @@ const gtagHead = GA4_ID
 export default defineConfig({
 	site: 'https://evlbox.com',
 	base: '/docs/',
+	redirects: {
+		'/game-servers/palworld/rcon-commands': '/docs/game-servers/palworld/admin-commands/#console-commands',
+		'/game-servers/palworld/scheduled-start': '/docs/game-servers/palworld/update-server/#schedule-restarts',
+		'/game-servers/palworld/delete-and-archive-saves': '/docs/game-servers/palworld/world-saves/',
+		'/game-servers/palworld/restore-saves': '/docs/game-servers/palworld/world-saves/#restore-your-world',
+		'/game-servers/palworld/migrate-save-data': '/docs/game-servers/palworld/world-saves/#move-a-world-onto-your-server',
+		'/game-servers/palworld/change-server-specs': '/docs/billing/change-server-specs/',
+	},
 	output: 'static',
 	integrations: [
 		starlight({
@@ -221,15 +229,10 @@ export default defineConfig({
 								{ label: 'Server Settings', slug: 'game-servers/palworld/server-settings' },
 								{ label: 'Settings Reference', slug: 'game-servers/palworld/settings-reference' },
 								{ label: 'Manage Players', slug: 'game-servers/palworld/manage-players' },
-								{ label: 'Admin Commands', slug: 'game-servers/palworld/admin-commands' },
+								{ label: 'Admin & Console Commands', slug: 'game-servers/palworld/admin-commands' },
 								{ label: 'Install Mods', slug: 'game-servers/palworld/install-mods' },
-								{ label: 'Delete & Archive Saves', slug: 'game-servers/palworld/delete-and-archive-saves' },
-								{ label: 'Change Server Specs', slug: 'game-servers/palworld/change-server-specs' },
-								{ label: 'Migrate Save Data', slug: 'game-servers/palworld/migrate-save-data' },
-								{ label: 'Restore Saves', slug: 'game-servers/palworld/restore-saves' },
-								{ label: 'Updating Your Server', slug: 'game-servers/palworld/update-server' },
-								{ label: 'Scheduled Restarts', slug: 'game-servers/palworld/scheduled-start' },
-								{ label: 'Console Commands', slug: 'game-servers/palworld/rcon-commands' },
+								{ label: 'World Saves', slug: 'game-servers/palworld/world-saves' },
+								{ label: 'Updates & Restarts', slug: 'game-servers/palworld/update-server' },
 								{ label: 'Xbox Server', slug: 'game-servers/palworld/xbox-server' },
 							],
 						},
@@ -347,6 +350,7 @@ export default defineConfig({
 					items: [
 						{ label: 'Overview', slug: 'billing' },
 						{ label: 'Server Hibernation', slug: 'billing/hibernation' },
+						{ label: 'Change RAM & CPU', slug: 'billing/change-server-specs' },
 					],
 				},
 			],
