@@ -1,0 +1,29 @@
+---
+title: Page not found
+description: This page doesn't exist. Search the EVLBOX docs or pick a game to find the guide you need.
+template: splash
+editUrl: false
+pagefind: false
+hero:
+  title: Page not found
+  tagline: This page has moved or never existed. Try the search bar at the top, or pick up the trail below.
+  image:
+    file: ../../assets/404.svg
+    alt: A puzzled gamer with a flashlight in front of the number 404
+  actions:
+    - text: Docs home
+      link: /docs/
+      icon: right-arrow
+      variant: primary
+    - text: Contact support
+      link: https://evlbox.com/help
+      icon: external
+      variant: secondary
+---
+
+import HomeSection from '../../components/HomeSection.astro';
+import GameGrid from '../../components/GameGrid.astro';
+
+<HomeSection title="Looking for a game guide?">
+	<GameGrid />
+</HomeSection>
