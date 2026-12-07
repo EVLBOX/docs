@@ -1,0 +1,98 @@
+---
+title: "Connect to your Terraria Server"
+description: "Find your Terraria server's address in the Nitro Panel and join it from the game with Join via IP, on Vanilla, tModLoader and TShock servers."
+---
+
+import HostingCTA from '../../../../components/HostingCTA.astro';
+
+<HostingCTA game="terraria" tiny />
+
+## Find your server address
+
+1. Log in to the [Nitro Panel](https://nitro.evlbox.com) and open your Terraria server.
+2. On the **Console** page, find the **Server address** tile on the right. Click it to copy the address.
+
+   <img src="/docs/terraria/panel/connect-address.png" alt="The Server address tile on the console page" width="372" height="106" loading="lazy" />
+
+The address is also on your server's row in **Home**, the panel's dashboard.
+
+<img src="/docs/terraria/panel/connect-dashboard.png" alt="The server address on the dashboard" width="1162" height="110" loading="lazy" />
+
+The address has two parts with a colon between them, for example `demo.evlbox.com:7777`. The part before the colon is the **address** and the number after it is the **port**. Terraria asks for them one at a time.
+
+:::caution
+Servers run on many different ports, so yours may not be Terraria's default of `7777`. Always use the port your panel shows.
+:::
+
+## Join from Terraria
+
+1. Start Terraria and click **Multiplayer**.
+
+   <img src="/docs/terraria/game/main-menu.png" alt="Multiplayer on Terraria's main menu" width="500" height="370" loading="lazy" />
+
+2. Pick the character you want to play.
+3. The multiplayer screen has three tabs: **Local**, **Friends** and **Servers**. Open **Servers** and click **Add Server**.
+4. Click **Address**, type your server's address (the part before the colon) and click **Submit**.
+
+   <img src="/docs/terraria/game/enter-ip.png" alt="Typing the server address in Terraria" width="500" height="262" loading="lazy" />
+
+5. Click **Port**, type your port (the number after the colon) and click **Submit**.
+6. If your server has a password, click **Password** and type it in the same way. Otherwise leave it as **None**.
+7. Click **Add**.
+
+   <img src="/docs/terraria/game/add-server.png" alt="The Add Server form with the address and port filled in" width="500" height="303" loading="lazy" />
+
+Your server is now saved under **Servers**. Pick it from the list to join, now and every time after.
+
+:::note
+Characters are saved on each player's own computer, not on the server. Players keep their character, items and progress when they join, and when you move your world.
+:::
+
+To set or change the password, see [Change your Server Settings](/docs/game-servers/terraria/server-settings/).
+
+## Join a tModLoader server
+
+Players can't join a [tModLoader server](/docs/game-servers/terraria/install-mods/) from plain Terraria. Everyone needs **tModLoader**, which is free on Steam for anyone who owns Terraria.
+
+1. Install [tModLoader](https://store.steampowered.com/app/1281930/tModLoader/) from Steam and start it.
+2. Click **Multiplayer**, then **Join via IP**, and pick your character.
+3. Type your server's address (the part before the colon) and click **Accept**.
+4. Type your port (the number after the colon) and click **Accept**.
+5. If the server has a password, type it and click **Accept**.
+
+tModLoader is built on an older Terraria version, so its menus look a little different from the current game's.
+
+If you don't have the server's mods, tModLoader lists them when you join and offers to download them. For a big mod pack it's quicker to subscribe to the same mods on the Steam Workshop before you join.
+
+Your tModLoader version has to match the server's.
+
+## Join a TShock server
+
+A TShock server is joined from plain Terraria with the same steps as above.
+
+:::caution
+TShock can be one Terraria version behind after a Terraria update, and players need exactly the same version as the server. See [Players get a version mismatch](/docs/game-servers/terraria/update-server/#players-get-a-version-mismatch).
+:::
+
+If the server owner has turned on **Require Login**, you need a TShock account before you can play. Open chat with **Enter** and type:
+
+```
+/register yourpassword
+/login yourpassword
+```
+
+After that, type `/login yourpassword` each time you join. See [Set Up TShock](/docs/game-servers/terraria/tshock-setup/).
+
+## Xbox and PlayStation players
+
+Since Terraria 1.4.6, the game lets Xbox and PlayStation players join a server by its address. This is for the **Vanilla** server type, on the same Terraria version as the console. Console players need their platform's online subscription, and can't join tModLoader servers.
+
+## Can't connect?
+
+- **Check the server is running.** The console shows `Type 'help' for a list of commands` once players can join. A brand new server creates its world first, which takes about a minute for a medium world and about two minutes for a large one.
+- **Check the port.** It must be the one in your panel, which may not be Terraria's default of `7777`.
+- **Check the address has no port in it.** The address and the port go in their own fields, without the colon.
+- **"You are not using the same version as this server."** Your game and the server are on different Terraria versions. See [Update your Server](/docs/game-servers/terraria/update-server/#players-get-a-version-mismatch).
+- **Wrong password?** Check **Server Password** in [Game Config](/docs/game-servers/terraria/server-settings/). A password changed there applies after a restart.
+- **Server won't start after you uploaded a world?** The world may be from a newer Terraria version than your server type can open. See [If the world is too new for the server](/docs/game-servers/terraria/switch-server-type/#if-the-world-is-too-new-for-the-server).
+- **Joining a tModLoader server from plain Terraria doesn't work.** Start tModLoader instead.

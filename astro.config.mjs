@@ -288,6 +288,24 @@ export default defineConfig({
 							],
 						},
 						{
+							label: 'Terraria',
+							collapsed: true,
+							items: [
+								{ label: 'Overview', slug: 'game-servers/terraria' },
+								{ label: 'Connect to Server', slug: 'game-servers/terraria/connect-to-server' },
+								{ label: 'Vanilla, TShock or tModLoader', slug: 'game-servers/terraria/switch-server-type' },
+								{ label: 'Server Settings', slug: 'game-servers/terraria/server-settings' },
+								{ label: 'Settings Reference', slug: 'game-servers/terraria/settings-reference' },
+								{ label: 'Players & World Map', slug: 'game-servers/terraria/manage-players' },
+								{ label: 'Console Commands', slug: 'game-servers/terraria/admin-commands' },
+								{ label: 'Install Mods (tModLoader)', slug: 'game-servers/terraria/install-mods' },
+								{ label: 'Set Up TShock', slug: 'game-servers/terraria/tshock-setup' },
+								{ label: 'Upload Singleplayer World', slug: 'game-servers/terraria/upload-singleplayer-world' },
+								{ label: 'Worlds & Backups', slug: 'game-servers/terraria/world-saves' },
+								{ label: 'Update Server', slug: 'game-servers/terraria/update-server' },
+							],
+						},
+						{
 							label: 'Tower Unite',
 							collapsed: true,
 							items: [

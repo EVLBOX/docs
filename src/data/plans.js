@@ -67,6 +67,20 @@ export const plans = {
 		slots: 'unlimited',
 		url: 'https://evlbox.com/games/satisfactory',
 	},
+	terraria: {
+		name: 'Terraria',
+		price: 6.0,
+		// $45/yr.
+		annualPrice: 3.75,
+		ram: 2,
+		vcpu: 2,
+		disk: 10,
+		maxRam: 8,
+		// Plans are sold by memory. The player limit is a setting, up to the
+		// game's own maximum of 255.
+		slots: 'unlimited',
+		url: 'https://evlbox.com/games/terraria',
+	},
 };
 
 /** Formats a price as a "from" price — `8.99` becomes `$8.99/mo`. */

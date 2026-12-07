@@ -96,8 +96,6 @@ To optimize **world generation settings** and reduce server load, you need to ma
   2. Locate the **server.properties** file.
   3. Manually adjust **world border** settings or any other settings you wish to change.
 
-   ![server_properties.png](/docs/minecraft/server_properties.png)
-
 ---
 
 ## **3. Install Performance Enhancing Plugins**
@@ -132,14 +130,12 @@ Ensure that your server is running the **optimal version of Java** for best perf
 2. Reduce the **entity tick rate** to **20** (the default is 20 ticks per second).
 3. Consider reducing the **block update** and **entity update rates** for better server efficiency.
 
-   **Note**: The **Paper configuration file** is located in the **`config`** directory. The main configuration file is **`paper-global.yml`**, and per-world settings can be found in **`paper-world-defaults.yml`**. ([docs.papermc.io](https://docs.papermc.io/paper/reference/configuration?utm_source=chatgpt.com))
+   **Note**: The **Paper configuration file** is located in the **`config`** directory. The main configuration file is **`paper-global.yml`**, and per-world settings can be found in **`paper-world-defaults.yml`**. ([docs.papermc.io](https://docs.papermc.io/paper/reference/configuration))
 
    **To edit these settings**:
    1. Go to **Files** in the **Nitro Panel**.
    2. Navigate to the **config** folder.
    3. Locate and edit the **`paper-global.yml`** file to adjust the desired settings.
-
-   ![paper_global.png](/docs/minecraft/paper_global.png)
 
 ---
 
