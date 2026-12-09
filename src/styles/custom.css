@@ -10,6 +10,10 @@
   --evl-orange: #e08e2d;
   --evl-page: #090540;
 
+  /* One corner size for everything boxy: buttons, tiles, cards, note boxes,
+     screenshots. Starlight's own search box and link cards already use it. */
+  --evl-radius: 0.5rem;
+
   /* Widen content area from default 50rem */
   --sl-content-width: 55rem;
 
@@ -86,6 +90,7 @@ nav a:hover {
 /* ===== BUTTONS / CTA ===== */
 /* Starlight marks the variant with a class: .primary, .secondary, .minimal */
 .sl-link-button {
+  border-radius: var(--evl-radius);
   font-weight: 600;
   transition: all 0.2s ease;
 }
@@ -126,7 +131,7 @@ nav a:hover {
 .card {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: 12px;
+  border-radius: var(--evl-radius);
 }
 
 /* ===== HERO ===== */
@@ -221,7 +226,7 @@ hr,
    given class="no-frame". */
 .sl-markdown-content img:not(:where(.not-content *, .no-frame, [src*="logo" i], [src$=".svg"])) {
   border: 1px solid var(--sl-color-hairline);
-  border-radius: 10px;
+  border-radius: var(--evl-radius);
 }
 
 /* Screenshots taken at 2x carry width/height attributes at half their pixel
@@ -253,7 +258,7 @@ hr,
 }
 
 .starlight-aside {
-  border-radius: 10px;
+  border-radius: var(--evl-radius);
 }
 
 /* ===== HEADER LINKS ===== */
@@ -380,7 +385,7 @@ starlight-toc a[aria-current='true'] {
   gap: 0.75rem;
   padding: 0.75rem 1rem;
   border: 1px solid var(--sl-color-hairline);
-  border-radius: 12px;
+  border-radius: var(--evl-radius);
   background: rgba(255, 255, 255, 0.04);
   box-shadow: none;
   font-size: var(--sl-text-xs);
@@ -421,7 +426,7 @@ starlight-toc a[aria-current='true'] {
    page. Match the dark, thin-bordered controls used elsewhere. */
 .sl-menu-button {
   border: 1px solid var(--sl-color-hairline);
-  border-radius: 10px;
+  border-radius: var(--evl-radius);
   background-color: rgba(255, 255, 255, 0.06);
   color: var(--sl-color-white);
   box-shadow: none;
