@@ -105,7 +105,6 @@ nav a:hover {
 .sl-link-button.primary:hover {
   background-color: #33ddff;
   border-color: #33ddff;
-  box-shadow: 0 0 20px rgba(0, 212, 255, 0.4);
   color: #090540;
 }
 
@@ -118,7 +117,6 @@ nav a:hover {
 
 .sl-link-button.secondary:hover {
   background-color: rgba(0, 212, 255, 0.1);
-  box-shadow: 0 0 15px rgba(0, 212, 255, 0.25);
   color: #00d4ff;
 }
 
@@ -135,10 +133,6 @@ nav a:hover {
 }
 
 /* ===== HERO ===== */
-.hero {
-  background: radial-gradient(ellipse at top, rgba(0, 212, 255, 0.08) 0%, transparent 60%);
-}
-
 /* Starlight's default leaves a very tall gap under the hero on desktop */
 @media (min-width: 50rem) {
   .hero {
