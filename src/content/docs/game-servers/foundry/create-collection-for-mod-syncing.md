@@ -79,11 +79,11 @@ To make this easier, you can use **Steam Collections** to sync your mod list acr
 We’re working to integrate **Steam Collection support** directly into the **EVLBOX Mod Loader**. Soon, your players will be able to install all mods in one click!
 
 Need help installing mods? Check out our guide:  
-👉 [**How to Add Mods to Foundry**](/docs/game-servers/foundry/how-to-add-mods)
+[**How to Add Mods to Foundry**](/docs/game-servers/foundry/how-to-add-mods)
 
 ---
 
 ### **Get Your Own Foundry Server with EVLBOX**
 
 Run your own **Foundry server** with EVLBOX and enjoy high-performance modded gameplay with friends.  
-🌐 [**Get a Foundry Server Now**](https://evlbox.com/games/foundry)
+[**Get a Foundry Server Now**](https://evlbox.com/games/foundry)

@@ -75,7 +75,9 @@ Before doing anything, make sure your server is **stopped** from the [**EVLBOX N
 
 `Steam\steamapps\workshop\content\983870\`
 
-> The `983870` folder is specific to **Foundry**.
+:::note
+The `983870` folder is specific to **Foundry**.
+:::
 
 Mods are often found under this path:
 
@@ -93,7 +95,9 @@ Mods are often found under this path:
 - Right-click and choose:  
   **Send to → Compressed (zipped) folder**
 
-> ✅ You can zip **one** or **multiple** mods. The EVLBOX Mod Loader handles both formats.
+:::tip
+You can zip **one** or **multiple** mods. The EVLBOX Mod Loader handles both formats.
+:::
 
 ![Zip Workshop Mods](/docs/foundry/zip-workshop-content.jpg)
 
@@ -125,7 +129,9 @@ Mods are often found under this path:
 
 The console will launch the **EVLBOX Foundry Mod Loader**, showing installed mods.
 
-> ⚠️ Sometimes multi-mod zips show duplicate mods. This is normal and won’t cause issues.
+:::note
+Sometimes multi-mod zips show duplicate mods. This is normal and won’t cause issues.
+:::
 
 ---
 
@@ -136,13 +142,13 @@ Foundry does **not support auto-syncing mods** with players. Everyone who joins 
 
 We strongly recommend using a **Steam Workshop Collection** to make this easy.
 
-👉 [**How to Create a Steam Collection for Mod Syncing**](/docs/game-servers/foundry/create-collection-for-mod-syncing)
+[**How to Create a Steam Collection for Mod Syncing**](/docs/game-servers/foundry/create-collection-for-mod-syncing)
 
 ---
 
 ### **Most Mods Require the "Unfoundry" Mod**
 To work correctly, most server mods need **Unfoundry**:  
-👉 [Unfoundry on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3297627927)
+[Unfoundry on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3297627927)
 
 ---
 
@@ -169,7 +175,7 @@ Mods for Foundry are still in **early access**. They may be buggy or unstable.
 
 ### **Need Help Connecting?**
 See our companion guide:  
-👉 [**How to Connect to a Foundry Server**](/docs/game-servers/foundry/how-to-connect-to-foundry)
+[**How to Connect to a Foundry Server**](/docs/game-servers/foundry/how-to-connect-to-foundry)
 
 ---
 

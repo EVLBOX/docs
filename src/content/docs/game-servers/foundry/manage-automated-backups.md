@@ -72,7 +72,9 @@ When you purchase a Foundry server from EVLBOX, a backup schedule is automatical
 - **Backup Timing**: Randomized to avoid conflicts with other servers on the same node
 - **Storage Location**: Offsite at EVLBOX’s **Canada Datacenter** for high availability
 
-> 🔒 When all 12 slots are used, the **oldest backup is deleted first**—unless it’s been manually locked by you.
+:::note
+When all 12 slots are used, the **oldest backup is deleted first**—unless it’s been manually locked by you.
+:::
 
 ---
 
@@ -89,7 +91,9 @@ When you purchase a Foundry server from EVLBOX, a backup schedule is automatical
 
 This confirms that the automatic backup system is in place.
 
-> ⚠️ **Do not delete this job.** If removed, EVLBOX will re-add it automatically.
+:::caution
+**Do not delete this job.** If removed, EVLBOX will re-add it automatically.
+:::
 
 ---
 
@@ -108,7 +112,9 @@ You may choose to manage backups manually using the 12 backup slots. To disable 
 
    ![disable schedule](/docs/foundry/schedule-disable.jpg)
 
-> 🚨 Disabling automatic backups reduces EVLBOX's ability to help recover your server in the event of node failure. We strongly recommend creating your own schedule if you disable this one.
+:::danger
+Disabling automatic backups reduces EVLBOX's ability to help recover your server in the event of node failure. We strongly recommend creating your own schedule if you disable this one.
+:::
 
 ---
 

@@ -46,7 +46,9 @@ For this example we'll use Jeer_178174133. You can rename this if you like, but 
 - Drag and drop your ZIP file into the folder.
 - Select the ZIP, checkmark it, then choose **Unarchive**.
 
-> ⚠️ Note: Save files are large and may take time to upload. Check progress via the cloud icon near “Create Directory”. See below screenshot for the upload "spinner"
+:::note
+Save files are large and may take time to upload. Check progress via the cloud icon near “Create Directory”. See below screenshot for the upload "spinner"
+:::
 
 ![Uploading Save](/docs/foundry/loading.jpg)  
 ![Unarchiving Save](/docs/foundry/unarchive.jpg)
