@@ -33,7 +33,7 @@ Your server's name, who can join, and how it shows up in the server list.
 | Server Password | Empty | Players must enter this password to join. Leave it empty for no password. Letters, numbers, `-` and `_` only. |
 | Admin Password | Empty | Password for admin commands in game. If you leave it empty, the server creates a random one and saves it in the file `.evlbox-admin-password`. Anyone who has this password can run admin commands, so use a strong one. |
 | Community Server (Public Lobby) | Off | Lists your server on the in-game community server list. **Xbox and PS5 players need this turned on**, because consoles can't join by IP address. |
-| Crossplay Platforms | Everyone | Which platforms can join: everyone, Steam and Mac, Xbox and PS5, or a single platform. Console players also need **Community Server** turned on. |
+| Crossplay Platforms | Everyone | Which platforms can join: everyone, PC (Steam, Epic and Mac), Xbox and PS5, or a single platform. Console players also need **Community Server** turned on. |
 | Server Region | NA | The region label shown for your server. |
 | Public IP | Empty | Read-only. Your server's address is filled in automatically. |
 | Use Authentication | True | Server authentication. Leave this on. |
