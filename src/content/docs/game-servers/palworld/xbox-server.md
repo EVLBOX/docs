@@ -3,7 +3,7 @@ title: "Console Crossplay: Xbox and PS5"
 description: "Enable crossplay so Xbox and PS5 players can join your Palworld server"
 ---
 
-Palworld dedicated servers now support full crossplay between Steam, Xbox, PS5, and Mac. Console players cannot type in an IP address — they can only join servers listed in the in-game **Community Servers** browser, so your server must be set as a community server for them to connect.
+Palworld dedicated servers support full crossplay between Steam, Epic, Xbox, PS5 and Mac. Console players cannot type in an IP address — they can only join servers listed in the in-game **Community Servers** browser, so your server must be set as a community server for them to connect.
 
 :::caution
 Characters are tied to the platform account they were created on. If a player switches platforms, they will start a new character. Buildings created on the server will still exist but may not be accessible due to being in a different Guild.
